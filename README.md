@@ -39,6 +39,7 @@ a week after they end.
 - `date` (one day) or `dates` (a list), as `YYYY-MM-DD`. Times are 24-hour `HH:MM`.
 - `region`: tampabay, orlando, spacecoast, northeast, northcentral, panhandle, southwest, southeast, keys.
 - `kind`: music, sports, arts, family, festival, market, food, comedy, outdoors, other.
+- `place` must match a name in `places.tsv` exactly (name, region, area; exported from the site). Linked events get an "Add to my day" button and borrow the place's photo.
 - Add `"cancel": true` to a row (same name, date and venue) to remove an event from the site.
 
 Editing this file by hand works too: the site picks up the change within about 12 hours,
