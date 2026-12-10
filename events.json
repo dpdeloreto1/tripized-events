@@ -1,5 +1,350 @@
 {
-  "batch": "setup",
-  "updated": "2026-12-10",
-  "events": []
+ "batch": "2026-12-18",
+ "updated": "2026-12-10",
+ "covers": "Fri Dec 18 - Sun Dec 20, 2026",
+ "events": [
+  {
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Raymond_James_Stadium02.JPG/960px-Raymond_James_Stadium02.JPG",
+   "credit": "Photo: Bernard Gagnon / CC BY-SA 3.0",
+   "name": "Gasparilla Bowl: Alabama vs. Cincinnati",
+   "date": "2026-12-18",
+   "time": "14:30",
+   "venue": "Raymond James Stadium",
+   "address": "4201 N Dale Mabry Hwy, Tampa, FL 33607",
+   "kind": "sports",
+   "region": "tampabay",
+   "pick": true,
+   "url": "https://www.gasparillabowl.com/category/gasparilla-bowl-2026/",
+   "blurb": "The 19th Gasparilla Bowl, and both teams' first trip to it. Friday afternoon kickoff, on ESPN."
+  },
+  {
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Raymond_James_Stadium02.JPG/960px-Raymond_James_Stadium02.JPG",
+   "credit": "Photo: Bernard Gagnon / CC BY-SA 3.0",
+   "name": "Buccaneers vs. Saints",
+   "date": "2026-12-20",
+   "time": "13:00",
+   "venue": "Raymond James Stadium",
+   "address": "4201 N Dale Mabry Hwy, Tampa, FL 33607",
+   "kind": "sports",
+   "region": "tampabay",
+   "pick": true,
+   "url": "https://www.buccaneers.com/game-day/2026/reg-week15/saints-at-buccaneers/",
+   "blurb": "The Bucs' holiday home game against their NFC South rival, a 1 pm kickoff."
+  },
+  {
+   "name": "Trans-Siberian Orchestra: The Ghosts of Christmas Eve",
+   "date": "2026-12-20",
+   "time": "15:00",
+   "venue": "Benchmark International Arena",
+   "address": "401 Channelside Dr, Tampa, FL 33602",
+   "kind": "music",
+   "region": "tampabay",
+   "pick": true,
+   "blurb": "The 30th-anniversary holiday rock show, with a 3 pm matinee and a 7:30 pm show."
+  },
+  {
+   "name": "Underoath: Define the Great Line 20th Anniversary Tour",
+   "date": "2026-12-18",
+   "time": "18:00",
+   "venue": "Yuengling Center",
+   "address": "12499 USF Bull Run Dr, Tampa, FL 33620",
+   "kind": "music",
+   "region": "tampabay",
+   "url": "https://www.livenation.com/event/vvG1VZ_GKNvPRR/underoath-define-the-great-line-20th-anniversary-tour",
+   "blurb": "The Tampa band ends its anniversary tour at home, with August Burns Red, Atreyu and Emery."
+  },
+  {
+   "name": "Holiday Lighted Boat Parade",
+   "date": "2026-12-19",
+   "time": "18:00",
+   "end": "21:00",
+   "venue": "Tampa Riverwalk",
+   "place": "Tampa Riverwalk",
+   "kind": "festival",
+   "price": "Free",
+   "pick": true,
+   "url": "https://thetampariverwalk.com/events/event-calendar.html",
+   "blurb": "Lit-up boats cruise the Hillsborough River past downtown. Find a spot along the Riverwalk early."
+  },
+  {
+   "name": "Santa Meet & Greet",
+   "date": "2026-12-19",
+   "time": "10:30",
+   "end": "13:30",
+   "venue": "Glazer Children's Museum",
+   "place": "Glazer Children's Museum",
+   "kind": "family",
+   "url": "https://thetampariverwalk.com/events/event-calendar.html",
+   "blurb": "Photos with Santa at the children's museum on the Riverwalk."
+  },
+  {
+   "name": "Christmas Town",
+   "dates": [
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "venue": "Busch Gardens Tampa Bay",
+   "place": "Busch Gardens Tampa Bay",
+   "kind": "family",
+   "price": "With park admission",
+   "url": "https://buschgardens.com/tampa/events/christmas-town/",
+   "blurb": "Lights across the park, holiday shows, Santa and coasters, every day through the holidays."
+  },
+  {
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/ZooTampa_at_Lowry_Park_Main_Entrance.jpg/960px-ZooTampa_at_Lowry_Park_Main_Entrance.jpg",
+   "credit": "Photo: ZooTampa / CC BY-SA 4.0",
+   "name": "Christmas in the Wild",
+   "dates": [
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "time": "16:00",
+   "end": "22:00",
+   "venue": "ZooTampa",
+   "place": "ZooTampa at Lowry Park",
+   "kind": "family",
+   "price": "$34.95 after 4 pm (members free)",
+   "url": "https://zootampa.org/events/christmas-in-the-wild/",
+   "blurb": "Over a million lights, light shows and animals after dark, on select nights through Dec. 30. Check the zoo's calendar before you go."
+  },
+  {
+   "name": "Winter Village",
+   "dates": [
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "venue": "Curtis Hixon Waterfront Park",
+   "place": "Curtis Hixon Waterfront Park",
+   "kind": "family",
+   "price": "Free to visit; skating is ticketed",
+   "url": "https://wintervillagetampa.com",
+   "blurb": "An outdoor ice rink on the Riverwalk, holiday shops and a nightly light show. Book a skate time online first."
+  },
+  {
+   "name": "Holiday Lights in the Gardens",
+   "dates": [
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "time": "17:30",
+   "end": "21:30",
+   "venue": "Florida Botanical Gardens",
+   "place": "Florida Botanical Gardens",
+   "kind": "family",
+   "price": "Free (donation suggested)",
+   "blurb": "About a million lights through the gardens in Largo, nightly through Jan. 3."
+  },
+  {
+   "name": "Mega Night Market: Christmas Food & Music Festival",
+   "dates": [
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "venue": "St. Pete Pier",
+   "place": "St. Pete Pier",
+   "kind": "food",
+   "blurb": "Street food, live music and holiday vendors at the Pier's Family Park."
+  },
+  {
+   "name": "St. Pete Indie Holiday Festival",
+   "date": "2026-12-20",
+   "time": "12:00",
+   "end": "16:00",
+   "venue": "Albert Whitted Park",
+   "address": "480 Bayshore Dr SE, St. Petersburg, FL 33701",
+   "kind": "market",
+   "region": "tampabay",
+   "price": "Free",
+   "url": "https://www.visitstpeteclearwater.com/event/indie-flea-st-pete-holiday-festival/2051",
+   "blurb": "The area's biggest local makers market of the year, on the downtown waterfront."
+  },
+  {
+   "name": "Enchant Christmas",
+   "dates": [
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "venue": "Tropicana Field",
+   "address": "1 Tropicana Dr, St. Petersburg, FL 33705",
+   "kind": "family",
+   "region": "tampabay",
+   "url": "https://www.visitstpeteclearwater.com/event/enchant-christmas/63083",
+   "blurb": "A giant holiday light maze, market and skating trail inside the Trop, through Dec. 27."
+  },
+  {
+   "name": "Trans-Siberian Orchestra: The Ghosts of Christmas Eve",
+   "date": "2026-12-19",
+   "time": "14:30",
+   "venue": "Kia Center",
+   "address": "400 W Church St, Orlando, FL 32801",
+   "kind": "music",
+   "region": "orlando",
+   "pick": true,
+   "blurb": "The 30th-anniversary holiday rock show, with a 2:30 pm matinee and a 7:30 pm show."
+  },
+  {
+   "name": "Holiday Ho, Ho, Ho-Down",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "venue": "Gatorland",
+   "place": "Gatorland",
+   "kind": "family",
+   "price": "With park admission",
+   "url": "https://www.gatorland.com/plan-your-visit/events/",
+   "blurb": "Gator Claus, Krampus Croc, the Skunk Ape, holiday music and vendors. The last weekend this year."
+  },
+  {
+   "name": "Oh, What Fun! Holiday Festival",
+   "dates": [
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "venue": "Lake Nona Town Center",
+   "address": "6955 Lake Nona Blvd, Orlando, FL 32827",
+   "kind": "festival",
+   "region": "orlando",
+   "price": "Free",
+   "url": "https://www.lakenona.com/?p=8759",
+   "blurb": "Lights, nightly snow, Santa and live shows around Lake Nona Town Center. Its final weekend."
+  },
+  {
+   "name": "Elf Fest Weekend at Boxi Park",
+   "dates": [
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "time": "11:00",
+   "end": "16:00",
+   "venue": "Boxi Park",
+   "address": "6955 Lake Nona Blvd, Orlando, FL 32827",
+   "kind": "family",
+   "region": "orlando",
+   "url": "https://www.gottagoorlando.com/post/events-and-things-to-do-in-orlando-this-month-december-2026",
+   "blurb": "A screening of Elf and Buddy himself on Friday, a mechanical reindeer Saturday and kids' crafts Sunday."
+  },
+  {
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Market_St%2C_Celebration.jpg/960px-Market_St%2C_Celebration.jpg",
+   "credit": "Photo: Michael Rivera / CC BY-SA 4.0",
+   "name": "Now Snowing in Celebration",
+   "dates": [
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "venue": "Celebration Town Center",
+   "place": "Celebration Town Center",
+   "kind": "family",
+   "price": "Free",
+   "blurb": "Nightly \"snow\" falls on Market Street, with holiday lights around the lake."
+  },
+  {
+   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/St_Augustine%2C_Florida_Feb_2024_-_St_George_Street.jpg/960px-St_Augustine%2C_Florida_Feb_2024_-_St_George_Street.jpg",
+   "credit": "Photo: Steve Shattuck / CC BY-SA 2.0",
+   "name": "Nights of Lights",
+   "dates": [
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "time": "18:00",
+   "end": "23:00",
+   "venue": "Historic downtown St. Augustine",
+   "place": "St. George Street",
+   "kind": "festival",
+   "price": "Free",
+   "url": "https://www.visitstaugustine.com/events/nights-lights",
+   "blurb": "Millions of white lights across the old town every night through Jan. 18. Trolley, boat and walking tours run nightly."
+  },
+  {
+   "name": "Venardos Circus",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "venue": "St. Augustine Amphitheatre",
+   "address": "1340C A1A S, St. Augustine, FL 32080",
+   "kind": "family",
+   "region": "northeast",
+   "blurb": "The animal-free, Broadway-style circus under a big top in the Amphitheatre lot. Doors open an hour early for the pre-show."
+  },
+  {
+   "name": "Venardos Circus",
+   "date": "2026-12-19",
+   "time": "14:00",
+   "venue": "St. Augustine Amphitheatre",
+   "address": "1340C A1A S, St. Augustine, FL 32080",
+   "kind": "family",
+   "region": "northeast",
+   "blurb": "The animal-free, Broadway-style circus. Shows at 2 pm and 5 pm; doors open an hour early."
+  },
+  {
+   "name": "Venardos Circus",
+   "date": "2026-12-20",
+   "time": "14:00",
+   "venue": "St. Augustine Amphitheatre",
+   "address": "1340C A1A S, St. Augustine, FL 32080",
+   "kind": "family",
+   "region": "northeast",
+   "blurb": "The animal-free, Broadway-style circus. Shows at 2 pm and 5 pm; doors open an hour early."
+  },
+  {
+   "name": "Saint Augustine Ballet: The Nutcracker",
+   "dates": [
+    "2026-12-18",
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "venue": "Lewis Auditorium, Flagler College",
+   "address": "14 Granada St, St. Augustine, FL 32084",
+   "kind": "arts",
+   "region": "northeast",
+   "blurb": "The city's own Nutcracker with professional guest dancers and local students. Check the ballet's site for show times."
+  },
+  {
+   "name": "St. Augustine Community Chorus: What Sweeter Music",
+   "dates": [
+    "2026-12-19",
+    "2026-12-20"
+   ],
+   "time": "19:30",
+   "venue": "Cathedral Basilica of St. Augustine",
+   "place": "Cathedral Basilica of St. Augustine",
+   "kind": "arts",
+   "url": "https://www.yahoo.com/lifestyle/articles/things-st-johns-county-december-162327264.html",
+   "blurb": "A holiday choral concert in the oldest parish church in the country."
+  },
+  {
+   "name": "Wreaths Across America",
+   "date": "2026-12-19",
+   "time": "12:00",
+   "venue": "St. Augustine National Cemetery",
+   "address": "104 Marine St, St. Augustine, FL 32084",
+   "kind": "other",
+   "region": "northeast",
+   "price": "Free",
+   "url": "https://www.yahoo.com/lifestyle/articles/things-st-johns-county-december-162327264.html",
+   "blurb": "Volunteers lay wreaths on veterans' graves at noon. Anyone can come and help."
+  },
+  {
+   "name": "Tolomato Cemetery Open Day",
+   "date": "2026-12-19",
+   "time": "11:00",
+   "end": "14:00",
+   "venue": "Tolomato Cemetery",
+   "address": "14 Cordova St, St. Augustine, FL 32084",
+   "kind": "other",
+   "region": "northeast",
+   "price": "Free",
+   "url": "https://www.yahoo.com/lifestyle/articles/things-st-johns-county-december-162327264.html",
+   "blurb": "The 1700s cemetery opens its gates on the third Saturday of the month, with free guided and self-guided tours."
+  }
+ ]
 }
