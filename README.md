@@ -2,11 +2,21 @@
 
 The weekend events list for [tripized.com](https://tripized.com).
 
-Every Wednesday a scheduled Claude task researches the coming Friday–Sunday across
-Florida, checks each event against the organizer's or venue's own page, and saves
-the list here as `events.json`. The Tripized plugin (2.44.0 and later) reads this
-file twice a day and adds the events to the site; listed events delete themselves
-a week after they end.
+Two lists live here, both in the same format:
+
+- `events.json`: every Wednesday a scheduled Claude task researches the coming
+  Friday–Sunday across Florida and replaces this file.
+- `shows.json`: once a month a scheduled Claude task lists the next three months of
+  shows at the theaters on the site (see `theaters.tsv`) and replaces this file.
+
+The Tripized plugin reads `events.json` (2.44.0 and later) and `shows.json` (2.45.0
+and later) twice a day and adds the events to the site. Pasting the same event twice
+updates it instead of doubling it, because events are matched on name + date + venue;
+listed events delete themselves a week after they end.
+
+Reference files: `places.tsv` (every attraction: name, region, area) and
+`theaters.tsv` (the theaters, with the exact venue names already used in listings).
+Both are exported from the site; refresh them when places are added.
 
 ## Format
 
