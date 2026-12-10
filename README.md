@@ -14,9 +14,15 @@ and later) twice a day and adds the events to the site. Pasting the same event t
 updates it instead of doubling it, because events are matched on name + date + venue;
 listed events delete themselves a week after they end.
 
-Reference files: `places.tsv` (every attraction: name, region, area) and
-`theaters.tsv` (the theaters, with the exact venue names already used in listings).
-Both are exported from the site; refresh them when places are added.
+Reference files: `places.tsv` (every attraction: name, region, area),
+`theaters.tsv` (the theaters, with the exact venue names already used in listings)
+and `bundled-shows.tsv` (the 792 show dates already built into the plugin, Dec 10,
+2026 to Mar 7, 2027: date, name, venue, place). Shows in `bundled-shows.tsv` are
+already on the site, so `shows.json` leaves them out unless one is cancelled (then a
+row with the same name, date and venue plus `"cancel": true`). The weekend list
+leaves theater, ballet, opera and symphony shows at the `theaters.tsv` venues to
+`shows.json`. These files are exported from the site; refresh them when places are
+added.
 
 ## Format
 
