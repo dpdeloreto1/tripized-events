@@ -1,4 +1,50 @@
 {
-  "updated": "2026-12-14",
-  "items": []
+ "updated": "2026-12-14",
+ "items": [
+  {
+   "id": "2026-12-14-magnet-applications",
+   "title": "Magnet and Fundamental School Applications Run Jan. 5-15",
+   "topic": "events",
+   "paragraphs": [
+    "Pinellas County Schools will take applications for magnet and fundamental programs from Jan. 5 to Jan. 15, 2027, for the 2027-28 school year.",
+    "The district's published timeline puts the acceptance period at Feb. 10-19, with late applications opening March 23. Families weighing these programs can use winter break to compare options and mark the January window."
+   ],
+   "source_name": "Pinellas County Schools",
+   "source_url": "https://www.pcsb.org/dap"
+  },
+  {
+   "id": "2026-12-14-ese-fair",
+   "title": "ESE Career, College and Life Fair Set for Jan. 14",
+   "topic": "events",
+   "paragraphs": [
+    "Pinellas County Schools will hold its ESE Career, College and Life Fair on Jan. 14, 2027, from 6 to 7:30 p.m.",
+    "The event takes place at Pinellas Technical College in Clearwater. Families of students in exceptional student education can check the district website for details before going."
+   ],
+   "source_name": "Pinellas County Schools",
+   "source_url": "https://www.pcsb.org/"
+  },
+  {
+   "id": "2026-12-08-enrollment-thresholds",
+   "title": "District Weighs Enrollment Rules for Future School Closures",
+   "topic": "district",
+   "paragraphs": [
+    "Pinellas school leaders are looking at draft guidelines that would decide which schools get reviewed for possible closure or consolidation. The board was scheduled to discuss them at a Dec. 8 workshop.",
+    "Under the draft, a review could be triggered when a school is below 65% of capacity, or has fewer than 450 students in elementary, 650 in middle or 850 in high school. Location, building age and community demand would also count.",
+    "These are proposals, not adopted policy. The discussion follows the closures and consolidations the board approved in October."
+   ],
+   "source_name": "Bay News 9",
+   "source_url": "https://baynews9.com/fl/tampa/news/2026/12/08/pinellas-school-board-to-weigh-new-enrollment-rules-for-future-school-closures"
+  },
+  {
+   "id": "2026-12-09-star-superintendent",
+   "title": "Pinellas Superintendent Named a 2026 STAR Superintendent",
+   "topic": "district",
+   "paragraphs": [
+    "Superintendent Kevin Hendrick has been named a 2026 STAR Superintendent by the Consortium of Florida Education Foundations, Pinellas County Schools announced Dec. 9.",
+    "The consortium is a statewide group for local education foundations, which raise money and support for public schools."
+   ],
+   "source_name": "Pinellas County Schools",
+   "source_url": "https://newsroom.pcsb.org/news/latest-news/latest-news/~board/latest-news-latest-news-73639/post/superintendent-kevin-hendrick-earns-statewide-leadership-award"
+  }
+ ]
 }
