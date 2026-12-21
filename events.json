@@ -1,910 +1,183 @@
 {
- "batch": "2026-12-18",
- "updated": "2026-12-16",
- "covers": "Fri Dec 18 - Sun Dec 20, 2026",
- "events": [
-  {
-   "name": "Gasparilla Bowl: Alabama vs. Cincinnati",
-   "date": "2026-12-18",
-   "time": "14:30",
-   "venue": "Raymond James Stadium",
-   "address": "4201 N Dale Mabry Hwy, Tampa, FL 33607",
-   "region": "tampabay",
-   "kind": "sports",
-   "url": "https://www.gasparillabowl.com/news-updates/",
-   "pick": true,
-   "blurb": "Alabama (SEC) meets Cincinnati (Big 12) in Tampa's college bowl game, televised on ESPN. Afternoon kickoff, so it pairs well with an evening downtown.",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Raymond_James_Stadium02.JPG/960px-Raymond_James_Stadium02.JPG",
-   "credit": "Photo: Bernard Gagnon / CC BY-SA 3.0"
-  },
-  {
-   "name": "Buccaneers vs. Saints",
-   "date": "2026-12-20",
-   "time": "13:00",
-   "venue": "Raymond James Stadium",
-   "address": "4201 N Dale Mabry Hwy, Tampa, FL 33607",
-   "region": "tampabay",
-   "kind": "sports",
-   "url": "https://www.buccaneers.com/news/how-to-watch-buccaneers-vs-saints-week-15-2026",
-   "pick": true,
-   "blurb": "The Bucs host division rival New Orleans in Week 15. Plan for heavy traffic around the stadium on game day.",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Raymond_James_Stadium02.JPG/960px-Raymond_James_Stadium02.JPG",
-   "credit": "Photo: Bernard Gagnon / CC BY-SA 3.0"
-  },
-  {
-   "name": "Trans-Siberian Orchestra: The Ghosts of Christmas Eve",
-   "date": "2026-12-20",
-   "time": "15:00",
-   "venue": "Benchmark International Arena",
-   "address": "401 Channelside Dr, Tampa, FL 33602",
-   "region": "tampabay",
-   "kind": "music",
-   "url": "https://www.livenation.com/venue/KovZpZA6k7IA/benchmark-international-arena-events",
-   "blurb": "The rock-orchestra holiday show returns for its 30th-anniversary tour. Two shows: 3 pm and 7:30 pm."
-  },
-  {
-   "name": "Underoath: Define the Great Line 20th Anniversary Tour",
-   "date": "2026-12-18",
-   "time": "18:30",
-   "venue": "Yuengling Center",
-   "address": "12499 USF Bull Run Dr, Tampa, FL 33620",
-   "region": "tampabay",
-   "kind": "music",
-   "url": "https://www.livenation.com/event/vvG1VZ_GKNvPRR/underoath-define-the-great-line-20th-anniversary-tour",
-   "blurb": "Tampa Bay's own Underoath play a hometown arena show marking 20 years of Define the Great Line, with August Burns Red, Atreyu and Emery."
-  },
-  {
-   "name": "Holiday Lighted Boat Parade",
-   "date": "2026-12-19",
-   "time": "18:15",
-   "end": "20:30",
-   "venue": "Tampa Riverwalk",
-   "place": "Tampa Riverwalk",
-   "kind": "festival",
-   "price": "Free",
-   "url": "https://thetampariverwalk.com/events/event-calendar.html/event/2026/12/19/holiday-lighted-boat-parade/574262",
-   "pick": true,
-   "blurb": "Decorated boats cruise from the tip of Davis Islands up the Hillsborough River to the Heights and back to Sparkman Wharf. Find a spot along the Riverwalk early."
-  },
-  {
-   "name": "Santa Meet & Greet",
-   "date": "2026-12-19",
-   "time": "10:30",
-   "end": "13:30",
-   "venue": "Glazer Children's Museum",
-   "place": "Glazer Children's Museum",
-   "kind": "family",
-   "url": "https://glazermuseum.org/event/santa-meet-greet-2/",
-   "blurb": "Kids can meet Santa, hear a morning storytime and make a craft. The museum's Gingerbread Village build is also up through December."
-  },
-  {
-   "name": "Christmas Town",
-   "dates": [
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "venue": "Busch Gardens Tampa Bay",
-   "place": "Busch Gardens Tampa Bay",
-   "kind": "family",
-   "price": "With park admission",
-   "url": "https://buschgardens.com/tampa/events/christmas-town/",
-   "blurb": "Millions of lights, holiday shows and Santa across the park, included with a regular ticket or pass. Runs park open to close; check times on the park calendar."
-  },
-  {
-   "name": "Christmas in the Wild",
-   "dates": [
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "time": "16:00",
-   "end": "22:00",
-   "venue": "ZooTampa",
-   "place": "ZooTampa at Lowry Park",
-   "kind": "family",
-   "price": "$34.95",
-   "url": "https://zootampa.org/?p=321187",
-   "blurb": "Over a million lights, a holiday market and animal encounters on select evenings at the zoo. Timed entry after 4 pm; members get in free.",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/ZooTampa_at_Lowry_Park_Main_Entrance.jpg/960px-ZooTampa_at_Lowry_Park_Main_Entrance.jpg",
-   "credit": "Photo: ZooTampa / CC BY-SA 4.0"
-  },
-  {
-   "name": "Winter Village",
-   "dates": [
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "venue": "Curtis Hixon Waterfront Park",
-   "place": "Curtis Hixon Waterfront Park",
-   "kind": "family",
-   "price": "Free",
-   "url": "https://www.tampa.gov/events/winter-village-presented-tampa-bay-lightning/196901",
-   "blurb": "Downtown Tampa's holiday village with an outdoor ice rink, local vendors and lights by the river. Park entry is free; skating sessions are ticketed, so check times and book ahead."
-  },
-  {
-   "name": "Holiday Lights in the Gardens",
-   "dates": [
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "time": "17:30",
-   "end": "21:30",
-   "venue": "Florida Botanical Gardens",
-   "place": "Florida Botanical Gardens",
-   "kind": "family",
-   "price": "Free",
-   "url": "https://www.visitstpeteclearwater.com/event/holiday-lights-gardens/48161",
-   "blurb": "A free walk-through light display in the Largo gardens, now in its 26th year. A $10 donation is suggested for guests over 12."
-  },
-  {
-   "name": "Mega Night Market: Christmas Food & Music Festival",
-   "dates": [
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "venue": "St. Pete Pier",
-   "place": "St. Pete Pier",
-   "kind": "food",
-   "price": "Free",
-   "url": "https://www.visitstpeteclearwater.com/event/mega-night-market-asian-food-music-festival/62281",
-   "blurb": "Street food, live music, holiday vendors and Santa photos at the Pier. Open Fri 5-10 pm, Sat 11 am-10 pm and Sun 11 am-9 pm."
-  },
-  {
-   "name": "St. Pete Indie Holiday Festival",
-   "date": "2026-12-20",
-   "time": "12:00",
-   "end": "16:00",
-   "venue": "Albert Whitted Park",
-   "address": "480 Bayshore Dr SE, St. Petersburg, FL 33701",
-   "region": "tampabay",
-   "kind": "market",
-   "price": "Free",
-   "url": "https://www.visitstpeteclearwater.com/event/st-pete-indie-holiday-festival/2051",
-   "blurb": "Local makers, vintage sellers and artists set up on the downtown waterfront for last-minute gift shopping."
-  },
-  {
-   "name": "Enchant Christmas",
-   "dates": [
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "venue": "Tropicana Field",
-   "address": "1 Tropicana Dr, St. Petersburg, FL 33705",
-   "region": "tampabay",
-   "kind": "family",
-   "price": "From $28",
-   "url": "https://www.visitstpeteclearwater.com/event/enchant-christmas/63083",
-   "blurb": "An indoor light maze, holiday market and ice skating trail inside Tropicana Field. Hours vary by day, so check times and book an entry slot."
-  },
-  {
-   "name": "Christmas Tidings",
-   "dates": [
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "venue": "The Florida Aquarium",
-   "place": "The Florida Aquarium",
-   "kind": "family",
-   "price": "With admission",
-   "url": "https://www.flaquarium.org/YuleTides",
-   "blurb": "The aquarium's holiday celebration with seasonal decor and activities, included with general admission. Santa is in daily from Dec 19."
-  },
-  {
-   "name": "Jingle Bell Family Fun Fest",
-   "date": "2026-12-19",
-   "time": "10:00",
-   "end": "17:00",
-   "venue": "Coachman Park",
-   "place": "Coachman Park and The Sound",
-   "kind": "festival",
-   "price": "Free",
-   "url": "https://www.visitstpeteclearwater.com/event/jingle-bell-family-fun-fest-coachman-park/62436",
-   "blurb": "A free day of holiday fun in downtown Clearwater with 100-plus vendors, Santa and Rudolph, a kids zone and silly contests for kids and pets."
-  },
-  {
-   "name": "St. Pete Saturday Morning Market",
-   "date": "2026-12-19",
-   "time": "09:00",
-   "end": "14:00",
-   "venue": "Al Lang Stadium parking lot",
-   "address": "100 1st Ave SE, St. Petersburg, FL 33701",
-   "region": "tampabay",
-   "kind": "market",
-   "price": "Free",
-   "url": "https://www.visitstpeteclearwater.com/event/st-pete-saturday-morning-market/2061",
-   "blurb": "St. Pete's big weekly market with produce, prepared food, crafts and live music on the downtown waterfront."
-  },
-  {
-   "name": "Sarasota Farmers Market",
-   "date": "2026-12-19",
-   "time": "07:00",
-   "end": "13:00",
-   "venue": "Lemon Avenue, downtown Sarasota",
-   "address": "1 N Lemon Ave, Sarasota, FL 34236",
-   "region": "tampabay",
-   "kind": "market",
-   "url": "https://www.visitsarasota.com/attractions-tours/sarasota-farmers-market",
-   "blurb": "Downtown Sarasota's long-running Saturday market, with produce, flowers, food stalls and crafts along Lemon Avenue."
-  },
-  {
-   "name": "Lights in Bloom",
-   "dates": [
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "time": "17:30",
-   "end": "21:00",
-   "venue": "Marie Selby Botanical Gardens",
-   "place": "Marie Selby Botanical Gardens",
-   "kind": "family",
-   "price": "From $34",
-   "url": "https://selby.org/?p=11655",
-   "pick": true,
-   "blurb": "Selby's bayfront gardens glow with more than two million lights. Early entry at 5:30 pm, general entry at 6:30 pm, last entry 8 pm; kids 5-17 pay less."
-  },
-  {
-   "name": "Trans-Siberian Orchestra: The Ghosts of Christmas Eve",
-   "date": "2026-12-19",
-   "time": "14:30",
-   "venue": "Kia Center",
-   "address": "400 W Church St, Orlando, FL 32801",
-   "region": "orlando",
-   "kind": "music",
-   "url": "https://www.kiacenter.com/events/detail/trans-siberian-orchestra-2026",
-   "pick": true,
-   "blurb": "The 30th-anniversary holiday rock show, with a 2:30 pm matinee and a 7:30 pm evening show. Doors open an hour before each show."
-  },
-  {
-   "name": "Oh, What Fun! Holiday Festival",
-   "dates": [
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "time": "17:00",
-   "end": "22:00",
-   "venue": "Lake Nona Town Center",
-   "address": "6955 Tavistock Lakes Blvd, Orlando, FL 32827",
-   "region": "orlando",
-   "kind": "festival",
-   "url": "https://lakenona.com/events/oh-what-fun-holiday-festival/",
-   "pick": true,
-   "blurb": "The festival's final weekend, with nightly snowfall and live entertainment, a makers' holiday market on Saturday and family activities on Sunday. Santa's Cottage visits start at $35 and need a reservation."
-  },
-  {
-   "name": "Holiday Blockbuster: Elf at Boxi Park",
-   "date": "2026-12-18",
-   "time": "18:00",
-   "end": "21:30",
-   "venue": "Boxi Park",
-   "address": "6955 Tavistock Lakes Blvd, Orlando, FL 32827",
-   "region": "orlando",
-   "kind": "family",
-   "url": "https://www.ohwhatfunlakenona.com/calendar",
-   "blurb": "An outdoor screening of Elf at the Lake Nona container park, part of Oh, What Fun! Themed activities start at 6 pm and the movie at 6:30."
-  },
-  {
-   "name": "Now Snowing in Celebration",
-   "dates": [
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "time": "18:00",
-   "venue": "Celebration Town Center",
-   "place": "Celebration Town Center",
-   "kind": "family",
-   "price": "Free",
-   "url": "https://www.experiencekissimmee.com/list/celebrate-holidays-kissimmee",
-   "blurb": "Snow falls on Market Street every evening at 6, 7, 8 and 9 pm. There is also a synthetic ice rink, carriage rides and a holiday train, which cost extra.",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Market_St%2C_Celebration.jpg/960px-Market_St%2C_Celebration.jpg",
-   "credit": "Photo: Michael Rivera / CC BY-SA 4.0"
-  },
-  {
-   "name": "Holiday Ho, Ho, Ho-Down",
-   "dates": [
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "venue": "Gatorland",
-   "place": "Gatorland",
-   "kind": "family",
-   "price": "With park admission",
-   "url": "https://www.gatorland.com/holiday-hohoho-down-2026/",
-   "blurb": "Photos with Gator Claus and the Krampus Croc, Skunk Ape carols, holiday music and craft vendors. This is the last weekend this year; check times."
-  },
-  {
-   "name": "EPCOT International Festival of the Holidays",
-   "dates": [
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "venue": "EPCOT",
-   "place": "EPCOT",
-   "kind": "food",
-   "url": "https://disneyworld.disney.go.com/events-tours/epcot/holiday-festival-entertainment/",
-   "blurb": "Holiday kitchens and storytellers around World Showcase. The Candlelight Processional, with a celebrity narrator, choir and orchestra, plays nightly at 4:45, 6:30 and 8 pm."
-  },
-  {
-   "name": "Disney Jollywood Nights",
-   "date": "2026-12-19",
-   "time": "19:30",
-   "end": "00:30",
-   "venue": "Disney's Hollywood Studios",
-   "place": "Disney's Hollywood Studios",
-   "kind": "family",
-   "price": "From $169",
-   "url": "https://disneyworld.disney.go.com/events-tours/hollywood-studios/jollywood-nights/",
-   "blurb": "A separately ticketed holiday evening at Hollywood Studios with special shows and entertainment. Ticket holders can enter from 5:30 pm."
-  },
-  {
-   "name": "Universal's Holiday Parade featuring Macy's",
-   "dates": [
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "venue": "Universal Studios Florida",
-   "place": "Universal Studios Florida",
-   "kind": "family",
-   "price": "With park admission",
-   "url": "https://www.universalorlando.com/web/en/us/things-to-do/events/universals-holiday-parade/index.html",
-   "blurb": "Giant Macy's balloons and floats roll through the park each evening during Holidays at Universal. Check times in the Universal app."
-  },
-  {
-   "name": "ICE! featuring The Polar Express at Christmas at Gaylord Palms",
-   "dates": [
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "venue": "Gaylord Palms Resort",
-   "address": "6000 W Osceola Pkwy, Kissimmee, FL 34746",
-   "region": "orlando",
-   "kind": "family",
-   "url": "https://www.gaylordhotels.com/the-polar-express-featured-in-ice-the-immersive-christmas-attraction-at-gaylord-palms",
-   "blurb": "Walk through rooms of hand-carved ice themed to The Polar Express, with ice slides, a carousel and Santa visits around the resort. Tickets are timed, so book ahead and check times."
-  },
-  {
-   "name": "Downtown for the Holidays at Lake Eola",
-   "dates": [
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "time": "17:30",
-   "venue": "Lake Eola Park",
-   "place": "Lake Eola Park",
-   "kind": "festival",
-   "price": "Free",
-   "url": "https://downtownorlando.com/holidays",
-   "blurb": "Free evenings around Lake Eola with the Christmas tree show, snowfall by Lake Eola House, a holiday train, Santa visits and the Merry Market. Live bands play each night."
-  },
-  {
-   "name": "Orlando Farmers Market",
-   "date": "2026-12-20",
-   "time": "10:00",
-   "end": "15:00",
-   "venue": "Lake Eola Park",
-   "place": "Lake Eola Park",
-   "kind": "market",
-   "url": "https://www.orlando.gov/Events/Orlando-Farmers-Market",
-   "blurb": "The Sunday market on the shore of Lake Eola, with produce, baked goods, plants and local makers."
-  },
-  {
-   "name": "Winter Park Farmers' Market",
-   "date": "2026-12-19",
-   "time": "08:00",
-   "end": "13:00",
-   "venue": "Central Park West Meadow",
-   "address": "150 N New York Ave, Winter Park, FL 32789",
-   "region": "orlando",
-   "kind": "market",
-   "url": "https://www.cityofwinterpark.org/farmers-market",
-   "blurb": "Winter Park's Saturday morning market in Central Park, a short walk from the Park Avenue shops."
-  },
-  {
-   "name": "Winter Garden Farmers Market",
-   "date": "2026-12-19",
-   "time": "08:00",
-   "end": "13:00",
-   "venue": "Downtown Pavilion",
-   "place": "Downtown Winter Garden",
-   "kind": "market",
-   "url": "https://wgfl.gov/369/Winter-Garden-Farmers-Market",
-   "blurb": "The Saturday market at the downtown pavilion on Plant Street. Santa visits from 9 am to noon this week."
-  },
-  {
-   "name": "Dazzling Nights",
-   "dates": [
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "time": "17:30",
-   "venue": "Harry P. Leu Gardens",
-   "place": "Harry P. Leu Gardens",
-   "kind": "outdoors",
-   "price": "$35-$56 adults",
-   "url": "https://www.leugardens.org/Events/Calendar-of-Events/Dazzling-Nights",
-   "blurb": "An evening light walk through Leu Gardens, with displays set among the trees and lakeside paths. Tickets are dated, so book ahead."
-  },
-  {
-   "name": "Nights of Lights",
-   "dates": [
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "venue": "Historic downtown St. Augustine",
-   "place": "St. George Street",
-   "kind": "festival",
-   "price": "Free",
-   "url": "https://www.visitstaugustine.com/event/nights-lights",
-   "pick": true,
-   "blurb": "Millions of white lights outline the old city every night from dusk. Walk the bayfront and the plaza, or see it from a trolley, train or boat tour.",
-   "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/St_Augustine%2C_Florida_Feb_2024_-_St_George_Street.jpg/960px-St_Augustine%2C_Florida_Feb_2024_-_St_George_Street.jpg",
-   "credit": "Photo: Steve Shattuck / CC BY-SA 2.0"
-  },
-  {
-   "name": "Venardos Circus",
-   "date": "2026-12-18",
-   "time": "19:00",
-   "venue": "St. Augustine Amphitheatre",
-   "address": "1340C A1A S, St. Augustine, FL 32080",
-   "region": "northeast",
-   "kind": "family",
-   "price": "$28.95 adults, $19.95 ages 3-12",
-   "url": "https://www.visitstaugustine.com/event/venardos-circus",
-   "blurb": "The animal-free, Broadway-style circus under a big top in the Amphitheatre lot. Doors open an hour early for the pre-show."
-  },
-  {
-   "name": "Venardos Circus",
-   "date": "2026-12-19",
-   "time": "14:00",
-   "venue": "St. Augustine Amphitheatre",
-   "address": "1340C A1A S, St. Augustine, FL 32080",
-   "region": "northeast",
-   "kind": "family",
-   "price": "$28.95 adults, $19.95 ages 3-12",
-   "url": "https://www.visitstaugustine.com/event/venardos-circus",
-   "blurb": "The animal-free, Broadway-style circus. Shows at 2 pm and 5 pm; doors open an hour early."
-  },
-  {
-   "name": "Venardos Circus",
-   "date": "2026-12-20",
-   "time": "14:00",
-   "venue": "St. Augustine Amphitheatre",
-   "address": "1340C A1A S, St. Augustine, FL 32080",
-   "region": "northeast",
-   "kind": "family",
-   "price": "$28.95 adults, $19.95 ages 3-12",
-   "url": "https://www.visitstaugustine.com/event/venardos-circus",
-   "blurb": "The animal-free, Broadway-style circus. Shows at 2 pm and 5 pm; doors open an hour early."
-  },
-  {
-   "name": "Saint Augustine Ballet: The Nutcracker",
-   "dates": [
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "venue": "Lewis Auditorium, Flagler College",
-   "address": "14 Granada St, St. Augustine, FL 32084",
-   "region": "northeast",
-   "kind": "arts",
-   "price": "$35-$50",
-   "url": "https://www.visitstaugustine.com/event/st-augustine-ballet-performs-nutcracker-0",
-   "blurb": "The city's own Nutcracker with professional guest dancers and local students. Shows Fri 7 pm, Sat 1:30 and 7 pm, Sun 2 pm."
-  },
-  {
-   "name": "St. Augustine Community Chorus: What Sweeter Music",
-   "date": "2026-12-19",
-   "time": "19:30",
-   "venue": "Cathedral Basilica of St. Augustine",
-   "place": "Cathedral Basilica of St. Augustine",
-   "kind": "music",
-   "price": "$30 adults, $12 under 17, $5 active military",
-   "url": "https://www.visitstaugustine.com/event/st-augustine-community-chorus-holiday-concert",
-   "blurb": "The community chorus's holiday concert in the candlelit cathedral on the plaza. A second performance is Sunday at 2 pm."
-  },
-  {
-   "name": "St. Augustine Community Chorus: What Sweeter Music",
-   "date": "2026-12-20",
-   "time": "14:00",
-   "venue": "Cathedral Basilica of St. Augustine",
-   "place": "Cathedral Basilica of St. Augustine",
-   "kind": "music",
-   "price": "$30 adults, $12 under 17, $5 active military",
-   "url": "https://www.visitstaugustine.com/event/st-augustine-community-chorus-holiday-concert",
-   "blurb": "An afternoon performance of the community chorus's holiday concert inside the Cathedral Basilica."
-  },
-  {
-   "name": "Wreaths Across America",
-   "date": "2026-12-19",
-   "time": "12:00",
-   "venue": "St. Augustine National Cemetery",
-   "address": "104 Marine St, St. Augustine, FL 32084",
-   "region": "northeast",
-   "kind": "other",
-   "price": "Free",
-   "url": "https://www.wreathsacrossamerica.org/pages/15653/Overview",
-   "blurb": "A short remembrance ceremony followed by volunteers placing wreaths on veterans' graves. Anyone can come and help lay wreaths."
-  },
-  {
-   "name": "Tolomato Cemetery Open Day",
-   "date": "2026-12-19",
-   "time": "11:00",
-   "end": "14:00",
-   "venue": "Tolomato Cemetery",
-   "address": "14 Cordova St, St. Augustine, FL 32084",
-   "region": "northeast",
-   "kind": "other",
-   "price": "Free",
-   "url": "https://tolomatocemetery.com/events",
-   "blurb": "The gates of the city's old Catholic cemetery open for self-guided visits and docent-led tours. Enter on Cordova Street."
-  },
-  {
-   "name": "The Christmas Market at Colonial Quarter",
-   "dates": [
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "time": "17:00",
-   "end": "22:00",
-   "venue": "Colonial Quarter",
-   "place": "Colonial Quarter",
-   "kind": "market",
-   "price": "$5 ages 14+, kids 13 and under free",
-   "url": "https://www.visitstaugustine.com/event/colonial-oak-holiday-market",
-   "blurb": "An evening holiday market with gifts and treats inside the Colonial Quarter on St. George Street, an easy stop during a Nights of Lights walk."
-  },
-  {
-   "name": "The Christmas Experience at Ancient City Farmstead",
-   "dates": [
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "time": "16:30",
-   "end": "21:00",
-   "venue": "Ancient City Farmstead",
-   "address": "395 St. Marks Pond Blvd, St. Augustine, FL 32095",
-   "region": "northeast",
-   "kind": "family",
-   "price": "$22.76 adults, $12.41 ages 3-15, under 3 free",
-   "url": "https://www.visitstaugustine.com/event/christmas-experience-ancient-city-farmstead",
-   "blurb": "A family Christmas outing on a farm north of town with lights and holiday activities. Saturday night also has an adults-only silent disco with separate tickets."
-  },
-  {
-   "name": "St. Augustine Amphitheatre Farmers Market",
-   "date": "2026-12-19",
-   "time": "08:30",
-   "end": "12:30",
-   "venue": "St. Augustine Amphitheatre front lot",
-   "address": "1340 A1A S, St. Augustine, FL 32080",
-   "region": "northeast",
-   "kind": "market",
-   "price": "Free",
-   "url": "https://marketspread.com/market/12484/st-augustine-amphitheatre-farmers-market/",
-   "blurb": "The weekly Saturday market with produce, baked goods, local makers and food trucks. The circus is set up nearby this weekend, so allow extra time to park."
-  },
-  {
-   "name": "RAM Holiday Market",
-   "dates": [
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "time": "11:00",
-   "end": "16:00",
-   "venue": "Riverside Arts Market",
-   "place": "Riverside Arts Market",
-   "kind": "market",
-   "url": "https://marketspread.com/market/9833/riverside-arts-market/events/94157/",
-   "blurb": "Riverside Arts Market's holiday edition under the Fuller Warren Bridge, with local artists, makers and food. Jax on Ice is right across the street."
-  },
-  {
-   "name": "Riverside Avondale Luminaria",
-   "date": "2026-12-20",
-   "time": "17:00",
-   "end": "20:00",
-   "venue": "Riverside and Avondale neighborhoods",
-   "address": "Riverside Avondale historic district, Jacksonville, FL 32205",
-   "region": "northeast",
-   "kind": "festival",
-   "price": "Free",
-   "url": "https://www.visitjacksonville.com/events/luminaria/",
-   "pick": true,
-   "blurb": "Thousands of paper-bag candles line the sidewalks of Jacksonville's historic Riverside and Avondale neighborhoods for one evening. It is best seen on foot or by slow drive."
-  },
-  {
-   "name": "Deck the Chairs",
-   "dates": [
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "time": "17:00",
-   "venue": "Latham Plaza and Seawalk Pavilion",
-   "address": "75 1st St N, Jacksonville Beach, FL 32250",
-   "region": "northeast",
-   "kind": "festival",
-   "price": "Free",
-   "url": "https://www.visitjacksonville.com/events/deck-the-chairs",
-   "blurb": "Lifeguard chairs decorated by local groups and lit up along the oceanfront each night, with student performances on weekends."
-  },
-  {
-   "name": "Jacksonville Beach Christmas Market",
-   "date": "2026-12-20",
-   "time": "10:00",
-   "end": "17:00",
-   "venue": "Seawalk Pavilion area",
-   "address": "11 1st St N, Jacksonville Beach, FL 32250",
-   "region": "northeast",
-   "kind": "market",
-   "price": "Free",
-   "url": "https://www.visitjacksonville.com/events/jacksonville-beach-christmas-market/",
-   "blurb": "A Sunday holiday market by the ocean next to the Deck the Chairs display, with local vendors and gifts."
-  },
-  {
-   "name": "Beaches Green Market",
-   "date": "2026-12-19",
-   "time": "10:00",
-   "end": "14:00",
-   "venue": "Penman Park",
-   "address": "321 Penman Rd, Jacksonville Beach, FL 32250",
-   "region": "northeast",
-   "kind": "market",
-   "price": "Free",
-   "url": "https://www.visitjacksonville.com/events/beaches-green-market/",
-   "blurb": "A Saturday farmers market at the beaches with local produce, baked goods and prepared food, open rain or shine."
-  },
-  {
-   "name": "Fernandina Beach Farmers Market",
-   "date": "2026-12-19",
-   "time": "09:00",
-   "end": "13:00",
-   "venue": "Downtown Fernandina Beach",
-   "place": "Historic Downtown Fernandina Beach",
-   "kind": "market",
-   "price": "Free",
-   "url": "https://www.ameliaisland.com/activity/fernandina-beach-farmers-market-2-2/2026-12-19/",
-   "blurb": "The Saturday morning farmers market in downtown Fernandina, a good start to a stroll down Centre Street."
-  },
-  {
-   "name": "College Football Playoff First Round: Texas Tech at Miami",
-   "date": "2026-12-19",
-   "time": "19:30",
-   "venue": "Hard Rock Stadium",
-   "address": "347 Don Shula Dr, Miami Gardens, FL 33056",
-   "region": "southeast",
-   "kind": "sports",
-   "url": "https://www.espn.com/college-football/story/_/id/48958840/2026-college-football-playoff-bowl-schedule-46-games",
-   "pick": true,
-   "blurb": "The No. 7 Miami Hurricanes host No. 10 Texas Tech in a first-round College Football Playoff game. Expect a big crowd and heavy traffic around the stadium."
-  },
-  {
-   "name": "Boca Raton Bowl: UConn vs. Florida Atlantic",
-   "date": "2026-12-18",
-   "time": "11:00",
-   "venue": "Flagler Credit Union Stadium (FAU)",
-   "address": "777 Glades Rd, Boca Raton, FL 33431",
-   "region": "southeast",
-   "kind": "sports",
-   "url": "https://bocaratonbowl.com/?p=84810",
-   "blurb": "FAU plays UConn in the Boca Raton Bowl on its home field, with a late-morning kickoff on ESPN."
-  },
-  {
-   "name": "Miami Heat vs. LA Clippers",
-   "date": "2026-12-18",
-   "time": "20:00",
-   "venue": "Kaseya Center",
-   "address": "601 Biscayne Blvd, Miami, FL 33132",
-   "region": "southeast",
-   "kind": "sports",
-   "url": "https://www.nba.com/heat/game/0022600385-clippers-vs-heat-miami-fl-12-18-2026",
-   "blurb": "The Heat host the Clippers downtown on Friday night. Doors open at 6:30 pm."
-  },
-  {
-   "name": "Miami Heat vs. Sacramento Kings",
-   "date": "2026-12-20",
-   "time": "18:00",
-   "venue": "Kaseya Center",
-   "address": "601 Biscayne Blvd, Miami, FL 33132",
-   "region": "southeast",
-   "kind": "sports",
-   "url": "https://www.nba.com/heat/game/0022600404",
-   "blurb": "A Sunday evening Heat game against the Kings. Doors open at 4:30 pm."
-  },
-  {
-   "name": "Ryan Castro: Los Chorros Con Richy Tour",
-   "date": "2026-12-19",
-   "time": "20:30",
-   "venue": "Kaseya Center",
-   "address": "601 Biscayne Blvd, Miami, FL 33132",
-   "region": "southeast",
-   "kind": "music",
-   "url": "https://www.kaseyacenter.com/events",
-   "blurb": "Colombian reggaeton artist Ryan Castro brings his tour to downtown Miami on Saturday night."
-  },
-  {
-   "name": "Florida Panthers vs. Calgary Flames",
-   "date": "2026-12-19",
-   "time": "13:00",
-   "venue": "Amerant Bank Arena",
-   "address": "1 Panther Pkwy, Sunrise, FL 33323",
-   "region": "southeast",
-   "kind": "sports",
-   "url": "https://www.nhl.com/panthers/news/florida-panthers-announce-2026-27-regular-season-schedule",
-   "blurb": "The Panthers host the Flames in a Saturday afternoon game, part of the arena's Hockey Holidays homestand."
-  },
-  {
-   "name": "Trans-Siberian Orchestra: The Ghosts of Christmas Eve",
-   "date": "2026-12-18",
-   "time": "19:00",
-   "venue": "Amerant Bank Arena",
-   "address": "1 Panther Pkwy, Sunrise, FL 33323",
-   "region": "southeast",
-   "kind": "music",
-   "url": "https://amerantbankarena.com",
-   "blurb": "Trans-Siberian Orchestra's holiday rock show, with its big light production, plays the arena on Friday night."
-  },
-  {
-   "name": "MOC Holiday Boat Parade",
-   "date": "2026-12-19",
-   "time": "19:00",
-   "end": "21:15",
-   "venue": "Bayfront Park",
-   "address": "301 N Biscayne Blvd, Miami, FL 33132",
-   "region": "southeast",
-   "kind": "festival",
-   "url": "https://www.miamiandbeaches.com/event/moc-2026-holiday-boat-parade/44522",
-   "blurb": "The Miami Outboard Club's lighted boat parade loops Star, Palm and Hibiscus islands on Biscayne Bay, with public viewing at Bayfront Park from 6 pm and fireworks at 9:15 pm."
-  },
-  {
-   "name": "Kennedy Under the Stars: Holiday Edition",
-   "date": "2026-12-19",
-   "time": "18:00",
-   "end": "22:00",
-   "venue": "Kennedy Space Center Visitor Complex",
-   "place": "Kennedy Space Center Visitor Complex",
-   "kind": "family",
-   "price": "$65 plus tax, parking included",
-   "url": "https://www.kennedyspacecenter.com/event/kennedy-under-the-stars-holiday-edition",
-   "pick": true,
-   "blurb": "An after-hours holiday night at the visitor complex with live entertainment, mini golf, late access to Space Shuttle Atlantis and other attractions, and a drone show in the Rocket Garden at 9:50 pm. It runs rain or shine."
-  },
-  {
-   "name": "Jolly Days at Brevard Zoo",
-   "dates": [
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "time": "10:00",
-   "end": "15:00",
-   "venue": "Brevard Zoo",
-   "place": "Brevard Zoo",
-   "kind": "family",
-   "url": "https://brevardzoo.org/special-events/jolly-days",
-   "blurb": "Meet Santa and Mrs. Claus, catch holiday music and activities, and watch the animals unwrap treats. It is included with daytime zoo admission."
-  },
-  {
-   "name": "WEC Winter Wonderland",
-   "dates": [
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "time": "17:00",
-   "end": "21:00",
-   "venue": "Grand Plaza at World Equestrian Center",
-   "place": "World Equestrian Center",
-   "kind": "family",
-   "price": "$14 advance, $16 at the door; 4 and under free",
-   "url": "https://worldequestriancenter.com/news/experience-the-magic-of-wec-winter-wonderland-returning-november-27-through-december-23/",
-   "blurb": "Millions of holiday lights fill the Grand Plaza, with Santa photos, the Grinch's lair, and live entertainment and line dancing lessons on weekend nights. Parking is free and tickets are date-specific."
-  },
-  {
-   "name": "Historic Holiday Nights at Edison & Ford Winter Estates",
-   "dates": [
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "time": "17:30",
-   "end": "21:00",
-   "venue": "Edison & Ford Winter Estates",
-   "place": "Edison & Ford Winter Estates",
-   "kind": "family",
-   "price": "$23 adults, $13 teens, $3 ages 6-12, 5 and under free",
-   "url": "https://www.edisonfordwinterestates.org/events/annual-historic-holiday-nights-celebration/",
-   "blurb": "The Edison and Ford winter homes and gardens are lit and decorated for the season. Last admission is 8:30 pm, and guided tours are sold on the day."
-  },
-  {
-   "name": "Johnsonville Night Lights in the Garden",
-   "dates": [
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "time": "18:00",
-   "end": "22:00",
-   "venue": "Naples Botanical Garden",
-   "place": "Naples Botanical Garden",
-   "kind": "family",
-   "price": "Non-members $42 adults, $20 children 4-17",
-   "url": "https://www.naplesgarden.org/events/johnsonville-night-lights-in-the-garden/2026-12-13/",
-   "blurb": "The botanical garden is lit up for its holiday night walk. Cheaper late-night tickets are sold for entry from 7:45 pm."
-  },
-  {
-   "name": "Christmas Boat Parade on Naples Bay",
-   "date": "2026-12-19",
-   "time": "18:15",
-   "venue": "Naples Bay",
-   "address": "880 12th Ave S, Naples, FL 34102",
-   "region": "southwest",
-   "kind": "festival",
-   "url": "https://www.eventbrite.com/e/2002431233724",
-   "blurb": "Decorated boats parade along Naples Bay at dusk. Ticketed seating at the City Dock is sold out, but the parade can be seen from waterfront spots along the bay."
-  },
-  {
-   "name": "Florida Everblades vs. Jacksonville Icemen",
-   "date": "2026-12-18",
-   "time": "19:30",
-   "venue": "Hertz Arena",
-   "address": "11000 Everblades Pkwy, Estero, FL 33928",
-   "region": "southwest",
-   "kind": "sports",
-   "url": "https://www.floridaeverblades.com/news/2026/09/florida-everblades-announce-2026-27-promotional-schedule",
-   "blurb": "ECHL hockey in Estero with a Winter Wonderland theme night. The two teams meet again on Saturday at 7 pm for Margaritaville Night."
-  },
-  {
-   "name": "Pensacola Winterfest",
-   "dates": [
-    "2026-12-18",
-    "2026-12-19",
-    "2026-12-20"
-   ],
-   "venue": "Plaza Wonderland, Palafox Place",
-   "place": "Palafox Street",
-   "kind": "family",
-   "price": "Tours $15-16 kids, $25-26 adults depending on night",
-   "url": "https://pensacolawinterfest.org",
-   "blurb": "Downtown Pensacola's holiday tours, including the Polar Express and Grinch tours and, from Saturday, the Scrooge and Marley Christmas Carol trolley tour. Check times when booking."
-  },
-  {
-   "name": "Running of the Elves 5K & Jingle Bell Mile",
-   "date": "2026-12-19",
-   "time": "08:00",
-   "end": "09:00",
-   "venue": "Kaya Island Eats",
-   "address": "618 Duval St, Key West, FL 33040",
-   "region": "keys",
-   "kind": "outdoors",
-   "price": "$46.99 adults; $39.99 kids 5-12 (rises after Dec 17)",
-   "url": "https://runsignup.com/Race/FL/KeyWest/RunningOfTheElvesKeyWest",
-   "blurb": "A festive early-morning 5K run or walk and a one-mile jingle bell fun run starting on Duval Street. Costumes are part of the fun."
-  },
-  {
-   "name": "The Great Gingerbread Build",
-   "date": "2026-12-19",
-   "time": "11:00",
-   "end": "14:00",
-   "venue": "Harry S. Truman Little White House",
-   "place": "Harry S. Truman Little White House",
-   "kind": "family",
-   "price": "Free (optional kits for sale)",
-   "url": "https://www.trumanlittlewhitehouse.org/?p=4640",
-   "blurb": "Decorate gingerbread houses on the museum lawn, with crackers, icing and candy provided. It is free, but RSVP for an 11:15, 12:15 or 1:15 arrival."
-  }
- ]
+  "batch": "2026-12-25",
+  "updated": "2026-12-21",
+  "covers": "Fri Dec 25 - Sun Dec 27, 2026",
+  "events": [
+    {
+      "name": "Nights of Lights",
+      "dates": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "venue": "Historic downtown St. Augustine",
+      "region": "northeast",
+      "kind": "festival",
+      "price": "Free",
+      "url": "https://www.visitstaugustine.com/event/nights-lights",
+      "place": "St. George Street",
+      "pick": true,
+      "blurb": "Millions of white lights across the historic district every night through Jan 18, 2027."
+    },
+    {
+      "name": "Magical Ride with Capt. Mayhem",
+      "dates": [
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "time": "18:15",
+      "end": "21:15",
+      "venue": "47 Cordova Street",
+      "address": "47 Cordova St, St. Augustine, FL",
+      "region": "northeast",
+      "kind": "family",
+      "url": "https://www.visitstaugustine.com/event/tasting-tours-capt-mayhem",
+      "blurb": "Guided holiday-lights ride that departs from Cordova Street and runs nightly Dec 26 to Jan 17."
+    },
+    {
+      "name": "Tampa Bay's Festival of Lights & Santa's Village",
+      "dates": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "time": "18:00",
+      "end": "22:00",
+      "venue": "Hillsborough County Fairgrounds",
+      "region": "tampabay",
+      "kind": "family",
+      "price": "$30 per car (rides extra)",
+      "url": "https://www.visittampabay.com/tampa-events/details/santas-carnival-at-tampa-bays-festival-of-lights/103309/",
+      "pick": true,
+      "blurb": "A 2-mile drive-thru light show plus Santa's Village with a Santa train, Ferris wheel and family coaster. Open Christmas Day; last night is Dec 27."
+    },
+    {
+      "name": "Dazzling Nights",
+      "dates": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "time": "17:30",
+      "end": "21:15",
+      "venue": "Harry P. Leu Gardens",
+      "region": "orlando",
+      "kind": "outdoors",
+      "price": "From $35 adults",
+      "url": "https://www.leugardens.org/Events/Calendar-of-Events/Holidays-at-Leu-Gardens",
+      "place": "Harry P. Leu Gardens",
+      "pick": true,
+      "blurb": "Timed-entry holiday light walk with a 50-foot snowman and new Polar Nights zone, nightly through Jan 3."
+    },
+    {
+      "name": "Johnsonville Night Lights in the Garden",
+      "dates": [
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "time": "18:00",
+      "venue": "Naples Botanical Garden",
+      "region": "southwest",
+      "kind": "outdoors",
+      "price": "From $36 adults (non-member)",
+      "url": "https://www.naplesgarden.org/events/johnsonville-night-lights-in-the-garden/2026-11-27/",
+      "place": "Naples Botanical Garden",
+      "blurb": "Holiday lights through the tropical garden. Closed Dec 24 and 25; open Dec 26 and 27."
+    },
+    {
+      "name": "Historic Holiday Nights",
+      "dates": [
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "time": "17:30",
+      "end": "21:00",
+      "venue": "Edison & Ford Winter Estates",
+      "region": "southwest",
+      "kind": "family",
+      "url": "https://www.edisonfordwinterestates.org/events/annual-historic-holiday-nights-celebration/",
+      "place": "Edison & Ford Winter Estates",
+      "blurb": "Evening holiday lights at the Edison and Ford estates through Jan 3. Closed Christmas Eve and Christmas Day."
+    },
+    {
+      "name": "Winter Village",
+      "dates": [
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "venue": "Curtis Hixon Waterfront Park",
+      "region": "tampabay",
+      "kind": "family",
+      "price": "Free entry (skating extra)",
+      "url": "https://www.tampabay28.com/in-your-community/winter-village-returns-to-downtown-tampa-with-free-admission-ice-skating-and-local-holiday-shopping",
+      "place": "Curtis Hixon Waterfront Park",
+      "blurb": "Outdoor ice skating, local vendors and the River of Lights cruise, open through Jan 3. Check the park for exact hours."
+    },
+    {
+      "name": "Enchant Christmas",
+      "dates": [
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "venue": "Tropicana Field",
+      "region": "tampabay",
+      "kind": "family",
+      "price": "Tickets from about $23",
+      "url": "https://www.visitstpeteclearwater.com/event/enchant-christmas/63083",
+      "blurb": "Indoor light maze and Christmas village with ice skating. The last day is Dec 27."
+    },
+    {
+      "name": "Light Up BSP",
+      "dates": [
+        "2026-12-25",
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "venue": "Bonnet Springs Park",
+      "region": "orlando",
+      "kind": "family",
+      "price": "Free",
+      "url": "https://www.legoland.com/florida/blog/things-to-do-on-new-years-eve-lakeland-fl/",
+      "blurb": "Free holiday lights and music at Bonnet Springs Park in Lakeland through Dec 31. Check the park for nightly hours."
+    },
+    {
+      "name": "Orlando Magic vs. Toronto Raptors",
+      "date": "2026-12-26",
+      "time": "19:00",
+      "venue": "Kia Center",
+      "region": "orlando",
+      "kind": "sports",
+      "blurb": "NBA home game in downtown Orlando."
+    },
+    {
+      "name": "Florida Panthers vs. Tampa Bay Lightning",
+      "date": "2026-12-26",
+      "venue": "Amerant Bank Arena",
+      "region": "southeast",
+      "kind": "sports",
+      "url": "https://www.nhl.com/panthers/news/florida-panthers-announce-2026-27-regular-season-schedule",
+      "pick": true,
+      "blurb": "Florida rivalry game in Sunrise. Check the Panthers site for the puck drop time."
+    },
+    {
+      "name": "Miami Heat vs. Charlotte Hornets",
+      "date": "2026-12-27",
+      "time": "18:00",
+      "venue": "Kaseya Center",
+      "region": "southeast",
+      "kind": "sports",
+      "blurb": "NBA home game in downtown Miami."
+    },
+    {
+      "name": "Miami Dolphins vs. Los Angeles Chargers",
+      "date": "2026-12-27",
+      "time": "13:00",
+      "venue": "Hard Rock Stadium",
+      "region": "southeast",
+      "kind": "sports",
+      "url": "https://www.miamiandbeaches.com/event/miami-dolphins-vs-los-angeles-chargers/18725",
+      "pick": true,
+      "blurb": "Week 16 NFL game in Miami Gardens, on FOX."
+    }
+  ]
 }
