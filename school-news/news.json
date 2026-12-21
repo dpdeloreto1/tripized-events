@@ -1,6 +1,51 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-21",
  "items": [
+  {
+   "id": "2026-12-21-starkey-road-bus-crash",
+   "title": "Two Pinellas School Buses Collide on Starkey Road",
+   "topic": "general",
+   "paragraphs": [
+    "Two Pinellas County school buses were in a rear-end crash on Wednesday, Dec. 16, shortly before 3 p.m. It happened in the southbound lanes of Starkey Road near 94th Avenue North.",
+    "Both buses were from Blanton Elementary School. The Florida Highway Patrol said about 69 people, including students and adults, were on board the two buses.",
+    "According to the highway patrol's initial account, one bus did not slow for traffic ahead and struck the back of the other. Troopers reported minor injuries. Representatives of the school district also went to the scene.",
+    "Early reports did not say how many people were hurt or whether anyone was taken to a hospital. The highway patrol is investigating, and its final findings had not been reported.",
+    "Families with questions about their own student can contact the school or the district. Because schools are on winter break, a reply may take longer than usual. If a child seems unwell after any crash, parents may want to check with a doctor."
+   ],
+   "rev": 1,
+   "source_name": "FOX 13 Tampa Bay",
+   "source_url": "https://www.fox13news.com/news/minor-injuries-reported-after-two-school-buses-collide-pinellas-county"
+  },
+  {
+   "id": "2026-12-21-graduation-rate-record",
+   "title": "Pinellas Graduation Rate Rises to a Record 94.4%",
+   "topic": "district",
+   "paragraphs": [
+    "Pinellas County Schools reports a graduation rate of 94.4%, the highest in the district's history. The district announced the figure on Dec. 18.",
+    "The statewide rate is 93.4%, which is also a record for Florida. The district says Pinellas has now beaten the state rate three years in a row.",
+    "Pinellas also ranks third among Florida's 10 largest school districts, according to the district.",
+    "The new number is one point above the district's 2024-25 rate of 93.4%, which was a record at the time. The state rate that year was 92.2%.",
+    "A districtwide figure does not show how any one high school is doing. Parents comparing schools may want to look up each school's own rate and ask what help is offered to students who fall behind on credits or required tests."
+   ],
+   "rev": 1,
+   "source_name": "Pinellas County Schools",
+   "source_url": "https://www.pcsb.org/"
+  },
+  {
+   "id": "2026-12-21-community-resource-expo",
+   "title": "Free Community Resource Expo Set for Jan. 28 in Clearwater",
+   "topic": "events",
+   "paragraphs": [
+    "Pinellas County Schools will hold a free Community Resource Expo on Jan. 28, 2027, from 5:30 to 7:30 p.m.",
+    "The expo will be at Clearwater High School, 1951 Gulf to Bay Blvd. in Clearwater.",
+    "The district says dozens of community partners will share information on early learning, education, health and wellness, careers and other local services. Family activities are also planned.",
+    "An evening like this can be a chance to ask several organizations questions in one visit. Parents may want to jot down what their family needs most, such as child care, after-school options or career training, before going.",
+    "Check the district website at pcsb.org for any changes before you head out."
+   ],
+   "rev": 1,
+   "source_name": "Pinellas County Schools",
+   "source_url": "https://www.pcsb.org/"
+  },
   {
    "id": "2026-12-17-tarpon-springs-delay",
    "title": "School Board Delays Tarpon Springs School Merger by One Year",
