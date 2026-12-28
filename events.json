@@ -1,183 +1,888 @@
 {
-  "batch": "2026-12-25",
-  "updated": "2026-12-21",
-  "covers": "Fri Dec 25 - Sun Dec 27, 2026",
+  "batch": "2027-01-01",
+  "updated": "2026-12-27",
+  "covers": "Fri Jan 1 - Sun Jan 3, 2027",
   "events": [
+    {
+      "name": "Tampa Bay Lightning vs. Buffalo Sabres",
+      "date": "2027-01-02",
+      "time": "19:00",
+      "venue": "Benchmark International Arena",
+      "address": "401 Channelside Dr, Tampa, FL 33602",
+      "region": "tampabay",
+      "kind": "sports",
+      "url": "https://www.nhl.com/lightning/news/tampa-bay-lightning-announce-2026-27-theme-nights-and-arena-giveaways",
+      "pick": true,
+      "blurb": "The Lightning host the Sabres downtown on Bolts & Boots Night. The team says times can change, so check before you head out."
+    },
+    {
+      "name": "Christmas Town at Busch Gardens",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "venue": "Busch Gardens Tampa Bay",
+      "place": "Busch Gardens Tampa Bay",
+      "region": "tampabay",
+      "kind": "family",
+      "price": "With park admission",
+      "url": "https://buschgardens.com/tampa/events/christmas-town/",
+      "pick": true,
+      "blurb": "The park stays dressed in holiday lights with seasonal food and shows through the first weekend of January. Christmas Town runs from park open to close on select nights, so check the park calendar for exact hours."
+    },
+    {
+      "name": "Winter Village at Curtis Hixon Park",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "venue": "Curtis Hixon Waterfront Park",
+      "place": "Curtis Hixon Waterfront Park",
+      "region": "tampabay",
+      "kind": "family",
+      "price": "Free",
+      "url": "https://www.tampabay28.com/in-your-community/winter-village-returns-to-downtown-tampa-with-free-admission-ice-skating-and-local-holiday-shopping",
+      "blurb": "Downtown Tampa's riverfront holiday village wraps up its season on Jan 3 with an outdoor ice rink and local vendors. Entry is free, and skating is $17 ($15 under 12) with an online reservation. Check holiday hours."
+    },
+    {
+      "name": "Winter Wonder",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "venue": "Williams Park",
+      "address": "350 2nd Ave N, St. Petersburg, FL 33701",
+      "region": "tampabay",
+      "kind": "family",
+      "url": "https://stpetecatalyst.com/events/winter-wonder/",
+      "blurb": "An open-air ice rink and holiday setup in downtown St. Pete's Williams Park, running through Jan 3. Skating is ticketed; check times and prices before you go."
+    },
+    {
+      "name": "Lights in Bloom at Selby Gardens",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02"
+      ],
+      "time": "17:30",
+      "end": "21:00",
+      "venue": "Marie Selby Botanical Gardens (Downtown Sarasota campus)",
+      "place": "Marie Selby Botanical Gardens",
+      "region": "tampabay",
+      "kind": "family",
+      "price": "From $34",
+      "url": "https://selby.org/?p=11655",
+      "pick": true,
+      "blurb": "Over two million lights fill the bayfront gardens for the final nights of the season, which ends Jan 2. Early entry is at 5:30 pm and general entry at 6:30 pm; kids 5-17 are $19-$24 and under-5s are free."
+    },
+    {
+      "name": "Christmas Tidings at The Florida Aquarium",
+      "dates": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "venue": "The Florida Aquarium",
+      "place": "The Florida Aquarium",
+      "region": "tampabay",
+      "kind": "family",
+      "price": "With admission",
+      "url": "https://www.flaquarium.org/YuleTides",
+      "blurb": "Holiday crafts, letters to Santa and dive shows wrap up the aquarium's holiday season on Jan 3. Check times, which vary by day."
+    },
+    {
+      "name": "St. Pete Saturday Morning Market",
+      "date": "2027-01-02",
+      "time": "09:00",
+      "end": "14:00",
+      "venue": "Al Lang Stadium parking lot",
+      "address": "100 1st Ave SE, St. Petersburg, FL 33701",
+      "region": "tampabay",
+      "kind": "market",
+      "url": "https://www.visitstpeteclearwater.com/event/st-pete-saturday-morning-market/2061",
+      "blurb": "St. Pete's large Saturday market fills the lot by Al Lang Stadium with local produce, food stands, crafts and live music."
+    },
+    {
+      "name": "Sarasota Farmers Market",
+      "date": "2027-01-02",
+      "time": "07:00",
+      "end": "13:00",
+      "venue": "Lemon Avenue, downtown Sarasota",
+      "address": "1 N Lemon Ave, Sarasota, FL 34236",
+      "region": "tampabay",
+      "kind": "market",
+      "url": "https://marketspread.com/market/32442/sarasota-farmers-market/",
+      "blurb": "Downtown Sarasota's long-running Saturday market, open rain or shine every week of the year, with local growers, food and crafts along Lemon Avenue."
+    },
+    {
+      "name": "Bradenton Public Market",
+      "date": "2027-01-02",
+      "time": "09:00",
+      "end": "14:00",
+      "venue": "Old Main Street",
+      "address": "400 Old Main St, Bradenton, FL 34205",
+      "region": "tampabay",
+      "kind": "market",
+      "url": "https://marketspread.com/market/32313/bradenton-public-market/",
+      "blurb": "The seasonal Saturday market on Bradenton's Old Main Street, with produce, food and local makers."
+    },
+    {
+      "name": "Dunedin Saturday Market",
+      "date": "2027-01-02",
+      "time": "09:00",
+      "end": "14:00",
+      "venue": "Pioneer Park",
+      "address": "420 Main St, Dunedin, FL 34698",
+      "region": "tampabay",
+      "kind": "market",
+      "url": "https://marketspread.com/market/13672/dunedin-saturday-market/?day=91475",
+      "blurb": "The first market of the 2027 season in downtown Dunedin's Pioneer Park, with farm stands and local vendors."
+    },
+    {
+      "name": "Hyde Park Village Fresh Market",
+      "date": "2027-01-03",
+      "time": "10:00",
+      "end": "15:00",
+      "venue": "Hyde Park Village",
+      "address": "1602 W Snow Cir, Tampa, FL 33606",
+      "region": "tampabay",
+      "kind": "market",
+      "url": "https://marketspread.com/market/13669/hyde-park",
+      "blurb": "The first-Sunday market in South Tampa's Hyde Park Village, with produce, baked goods and local makers along the village streets."
+    },
+    {
+      "name": "Kenwood Sunday Market St. Pete",
+      "date": "2027-01-03",
+      "time": "10:00",
+      "end": "14:00",
+      "venue": "St. Petersburg High School",
+      "address": "2501 5th Ave N, St. Petersburg, FL 33713",
+      "region": "tampabay",
+      "kind": "market",
+      "url": "https://marketspread.com/market/13671/corey-avenue/",
+      "blurb": "A weekly Sunday market in St. Pete's Kenwood area, with farm stands, food and local vendors."
+    },
+    {
+      "name": "The Farmers' Market at Lakewood Ranch",
+      "date": "2027-01-03",
+      "time": "10:00",
+      "end": "14:00",
+      "venue": "Waterside Place",
+      "address": "1560 Lakefront Dr, Sarasota, FL 34240",
+      "region": "tampabay",
+      "kind": "market",
+      "url": "https://marketspread.com/market/34419/the-farmers-market-at-lakewood-ranch/",
+      "blurb": "A year-round Sunday market by the lake at Waterside Place in Lakewood Ranch."
+    },
+    {
+      "name": "Sunday Polo at Sarasota Polo Club",
+      "date": "2027-01-03",
+      "time": "13:00",
+      "venue": "Sarasota Polo Club",
+      "address": "8201 Polo Club Ln, Sarasota, FL 34240",
+      "region": "tampabay",
+      "kind": "sports",
+      "url": "https://sarasotapolo.com/season-schedule",
+      "blurb": "Sunday polo is back for the winter season in Lakewood Ranch. Gates open at 10 am for tailgating and picnics, and kids 12 and under get in free to general admission."
+    },
+    {
+      "name": "Sensory Saturday at the Museum of Fine Arts",
+      "date": "2027-01-02",
+      "time": "10:00",
+      "end": "12:00",
+      "venue": "Museum of Fine Arts, St. Petersburg",
+      "place": "Museum of Fine Arts St. Petersburg",
+      "region": "tampabay",
+      "kind": "family",
+      "url": "https://mfastpete.org/events-calendar/category/sensory-saturdays/",
+      "blurb": "A quieter morning at the museum for families with kids who have sensory sensitivities, with gallery audio turned down and hands-on sensory play."
+    },
+    {
+      "name": "Last days of Canvas City and The Art of Care at The Ringling",
+      "dates": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "venue": "The Ringling, Museum of Art",
+      "place": "The Ringling",
+      "region": "tampabay",
+      "kind": "arts",
+      "url": "https://ringling.org/explore/exhibitions",
+      "blurb": "Two Museum of Art exhibitions, Canvas City and The Art of Care: Conservation at The Ringling, close Jan 3. The museum is closed on New Year's Day and open 10 am to 5 pm on the weekend."
+    },
+    {
+      "name": "Cheers to New Year's 5K Run/Walk - Tampa",
+      "date": "2027-01-01",
+      "time": "10:00",
+      "venue": "Gadsden Park",
+      "address": "6901 S MacDill Ave, Tampa, FL 33611",
+      "region": "tampabay",
+      "kind": "sports",
+      "price": "$45",
+      "url": "https://runsignup.com/Race/Info/FL/Tampa/CheersToNewYearS5kRunWalkTampa",
+      "blurb": "A New Year's Day 5K run or walk in South Tampa's Gadsden Park. Registration is $25 for ages 20 and under, and the price goes up after Dec 31."
+    },
+    {
+      "name": "Cheers to New Years 5K - St. Pete",
+      "date": "2027-01-01",
+      "venue": "3 Daughters Brewing",
+      "address": "222 22nd St S, St. Petersburg, FL 33712",
+      "region": "tampabay",
+      "kind": "sports",
+      "url": "https://runsignup.com/Race/CheersToNewYears5KStPete/Page-1",
+      "blurb": "A New Year's Day 5K based at 3 Daughters Brewing, where packet pickup opens at 11 am. Check the start time."
+    },
+    {
+      "name": "Rise and Run 5K",
+      "date": "2027-01-01",
+      "time": "08:00",
+      "venue": "Tom Bennett Park",
+      "address": "400 Cypress Creek Blvd, Bradenton, FL 34221",
+      "region": "tampabay",
+      "kind": "sports",
+      "price": "$37",
+      "url": "https://runsignup.com/Race/FL/Bradenton/RiseRun",
+      "blurb": "An early New Year's Day 5K in Manatee County. A virtual option is also available."
+    },
+    {
+      "name": "Adam Yenser at McCurdy's Comedy Theatre",
+      "dates": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "venue": "McCurdy's Comedy Theatre",
+      "address": "1923 Ringling Blvd, Sarasota, FL 34236",
+      "region": "tampabay",
+      "kind": "comedy",
+      "url": "https://americanarenas.com/venue/mccurdys-comedy-theatre/",
+      "blurb": "Stand-up comic Adam Yenser plays Sarasota's comedy club, with listed shows at 6:30 and 8:50 pm Saturday and 7 pm Sunday. Check times with the club."
+    },
+    {
+      "name": "Citrus Bowl: Oklahoma vs. Wisconsin",
+      "date": "2027-01-02",
+      "time": "12:00",
+      "venue": "Camping World Stadium",
+      "address": "1 Citrus Bowl Pl, Orlando, FL 32805",
+      "region": "orlando",
+      "kind": "sports",
+      "url": "https://floridacitrussports.com/blog/fcs-announces-2026-27-college-football-schedule-at-camping-world-stadium/",
+      "pick": true,
+      "blurb": "The 81st Citrus Bowl brings No. 14 Oklahoma and No. 25 Wisconsin to Orlando for a noon kickoff on ABC. A free Fan Fest tailgate runs outside the stadium on game day."
+    },
+    {
+      "name": "Orlando Magic vs. Memphis Grizzlies",
+      "date": "2027-01-03",
+      "time": "18:00",
+      "venue": "Kia Center",
+      "address": "400 W Church St, Orlando, FL 32801",
+      "region": "orlando",
+      "kind": "sports",
+      "url": "https://www.nba.com/magic/game/0022600504-grizzlies-vs-magic-orlando-fl-01-03-2027/event-details",
+      "blurb": "The Magic host the Grizzlies in an early Sunday-evening tip downtown. It is the team's only home game of the holiday weekend."
+    },
+    {
+      "name": "Orlando Solar Bears vs. South Carolina Stingrays",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02"
+      ],
+      "time": "19:00",
+      "venue": "Kia Center",
+      "address": "400 W Church St, Orlando, FL 32801",
+      "region": "orlando",
+      "kind": "sports",
+      "url": "https://orlandosolarbearshockey.com/news/2026/08/solar-bears-announce-2026-27-schedule-updates",
+      "blurb": "Orlando's ECHL hockey team plays back-to-back home games against the Stingrays on New Year's Day and Saturday, both at 7 p.m."
+    },
+    {
+      "name": "UCF Men's Basketball vs. Utah",
+      "date": "2027-01-02",
+      "venue": "Addition Financial Arena",
+      "address": "12777 Gemini Blvd N, Orlando, FL 32816",
+      "region": "orlando",
+      "kind": "sports",
+      "url": "https://www.deseret.com/sports/2026/09/17/utah-utes-basketball-big-12-schedule-release-2026-27/",
+      "blurb": "The Knights open Big 12 play at home against Utah. Check times, as listings disagree on tipoff."
+    },
+    {
+      "name": "UCF Women's Basketball vs. Arizona State",
+      "date": "2027-01-02",
+      "venue": "Addition Financial Arena",
+      "address": "12777 Gemini Blvd N, Orlando, FL 32816",
+      "region": "orlando",
+      "kind": "sports",
+      "url": "https://www.espn.com/womens-college-basketball/team/schedule/_/id/2116",
+      "blurb": "UCF's women host Arizona State in a Big 12 game on campus, listed for early afternoon. Check times before you go."
+    },
+    {
+      "name": "Dazzling Nights at Leu Gardens",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "venue": "Harry P. Leu Gardens",
+      "address": "1920 N Forest Ave, Orlando, FL 32803",
+      "region": "orlando",
+      "kind": "family",
+      "price": "From $35",
+      "url": "https://www.leugardens.org/Events/Calendar-of-Events/Dazzling-Nights",
+      "place": "Harry P. Leu Gardens",
+      "pick": true,
+      "blurb": "The final three nights of the garden's walk-through light show, which closes Jan. 3. Timed evening tickets are sold separately from daytime garden admission; check times."
+    },
+    {
+      "name": "Holidays at Universal Orlando",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "venue": "Universal Orlando Resort",
+      "address": "6000 Universal Blvd, Orlando, FL 32819",
+      "region": "orlando",
+      "kind": "family",
+      "price": "With park admission",
+      "url": "https://www.universalorlando.com/web/en/us/things-to-do/events/holidays-at-universal",
+      "place": "Universal Studios Florida",
+      "blurb": "Last weekend for Universal's holiday season, including the holiday parade, Grinchmas and Christmas in the Wizarding World. It wraps up Jan. 3."
+    },
+    {
+      "name": "SeaWorld's Christmas Celebration",
+      "date": "2027-01-01",
+      "venue": "SeaWorld Orlando",
+      "address": "7007 SeaWorld Dr, Orlando, FL 32821",
+      "region": "orlando",
+      "kind": "family",
+      "price": "With park admission",
+      "url": "https://seaworld.com/orlando/events/christmas-celebration",
+      "place": "SeaWorld Orlando",
+      "blurb": "New Year's Day is the last night for SeaWorld's Holiday Reflections fireworks, along with the park's holiday lights and shows. Check park hours."
+    },
+    {
+      "name": "Three Kings Celebration at SeaWorld",
+      "dates": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "venue": "SeaWorld Orlando",
+      "address": "7007 SeaWorld Dr, Orlando, FL 32821",
+      "region": "orlando",
+      "kind": "festival",
+      "price": "With park admission",
+      "url": "https://seaworld.com/orlando/events/3-kings-celebration",
+      "place": "SeaWorld Orlando",
+      "blurb": "SeaWorld marks Three Kings Day with a storyteller nativity at 12:30, 1:30 and 2:30 p.m., a Latin band from 1 to 5 p.m., a kids' craft station and Latin holiday food like empanadas and coquito."
+    },
+    {
+      "name": "Disney Jollywood Nights",
+      "date": "2027-01-03",
+      "time": "19:30",
+      "end": "00:30",
+      "venue": "Disney's Hollywood Studios",
+      "address": "351 S Studio Dr, Lake Buena Vista, FL 32830",
+      "region": "orlando",
+      "kind": "family",
+      "price": "From $169",
+      "url": "https://disneyworld.disney.go.com/events-tours/hollywood-studios/jollywood-nights/",
+      "place": "Disney's Hollywood Studios",
+      "blurb": "Disney's separately ticketed after-hours holiday party at Hollywood Studios runs into January for the first time. Ticket holders can enter from 5:30 p.m."
+    },
+    {
+      "name": "Christmas at Gaylord Palms with ICE!",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "venue": "Gaylord Palms Resort",
+      "address": "6000 W Osceola Pkwy, Kissimmee, FL 34746",
+      "region": "orlando",
+      "kind": "family",
+      "url": "https://www.experiencekissimmee.com/blog/christmas-gaylord-palms",
+      "blurb": "The resort's holiday program, built around ICE! featuring The Polar Express carved in ice, ends Jan. 3. Tickets are open to non-guests; check times."
+    },
+    {
+      "name": "Eola Wonderland Christmas Tree Show",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "time": "17:45",
+      "venue": "Lake Eola Park",
+      "address": "512 E Washington St, Orlando, FL 32801",
+      "region": "orlando",
+      "kind": "family",
+      "price": "Free",
+      "url": "https://downtownorlando.com/holidays",
+      "place": "Lake Eola Park",
+      "blurb": "The big Christmas tree at Lake Eola puts on a light show at 5:45, 6:45, 7:45, 8:45 and 9:45 p.m. nightly through Jan. 6."
+    },
+    {
+      "name": "Holiday Projection Show at the History Center",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02"
+      ],
+      "time": "17:30",
+      "end": "22:00",
+      "venue": "Orange County Regional History Center",
+      "address": "65 E Central Blvd, Orlando, FL 32801",
+      "region": "orlando",
+      "kind": "family",
+      "url": "https://downtownorlando.com/holidays",
+      "place": "Orange County Regional History Center",
+      "blurb": "A holiday projection show plays every 15 minutes from 5:30 to 10 p.m. at the downtown History Center, ending Jan. 2."
+    },
+    {
+      "name": "Saturday Nite Classic Car Show & Cruise",
+      "date": "2027-01-02",
+      "time": "13:00",
+      "end": "23:00",
+      "venue": "Old Town Kissimmee",
+      "address": "5770 W Irlo Bronson Memorial Hwy, Kissimmee, FL 34746",
+      "region": "orlando",
+      "kind": "other",
+      "price": "Free",
+      "url": "https://www.experiencekissimmee.com/article/revving-car-shows-old-town-kissimmee",
+      "place": "Old Town Kissimmee",
+      "blurb": "Old Town's long-running weekly classic car show starts at 1 p.m., and the cars cruise Main Street at 8:30 p.m."
+    },
+    {
+      "name": "Orlando Farmers Market at Lake Eola",
+      "date": "2027-01-03",
+      "time": "10:00",
+      "end": "15:00",
+      "venue": "Lake Eola Park",
+      "address": "E Central Blvd & N Eola Dr, Orlando, FL 32801",
+      "region": "orlando",
+      "kind": "market",
+      "price": "Free",
+      "url": "https://www.orlandofarmersmarket.com/faqs",
+      "place": "Lake Eola Park",
+      "blurb": "Downtown's Sunday market fills the lakeside with produce, prepared food and local vendors. Check the market's social media for any holiday changes."
+    },
+    {
+      "name": "Winter Park Farmers' Market",
+      "date": "2027-01-02",
+      "time": "08:00",
+      "end": "13:00",
+      "venue": "Central Park West Meadow",
+      "address": "150 N New York Ave, Winter Park, FL 32789",
+      "region": "orlando",
+      "kind": "market",
+      "price": "Free",
+      "url": "https://www.cityofwinterpark.org/farmers-market",
+      "blurb": "Winter Park's Saturday morning market with produce, flowers, baked goods and local vendors near Park Avenue."
+    },
+    {
+      "name": "Winter Garden Farmers Market",
+      "date": "2027-01-02",
+      "time": "08:00",
+      "end": "13:00",
+      "venue": "Downtown Pavilion",
+      "address": "104 S Lakeview Ave, Winter Garden, FL 34787",
+      "region": "orlando",
+      "kind": "market",
+      "price": "Free",
+      "url": "https://wgfl.gov/369/Winter-Garden-Farmers-Market",
+      "place": "Downtown Winter Garden",
+      "blurb": "The year-round Saturday market in downtown Winter Garden, with live music from 9 a.m. to 1 p.m."
+    },
+    {
+      "name": "Downtown Clermont Farmers Market",
+      "date": "2027-01-03",
+      "time": "09:00",
+      "end": "14:00",
+      "venue": "Downtown Clermont",
+      "address": "8th St & Montrose St, Clermont, FL 34711",
+      "region": "orlando",
+      "kind": "market",
+      "price": "Free",
+      "url": "https://www.clermontdowntown.com/farmers-market",
+      "blurb": "Clermont's Sunday market takes over 8th and Montrose streets downtown. Free parking is available at the City Center and Minneola Avenue lots."
+    },
+    {
+      "name": "Celebration Farmers Market",
+      "date": "2027-01-03",
+      "time": "10:00",
+      "end": "14:00",
+      "venue": "Celebration Town Center",
+      "address": "Market St, Celebration, FL 34747",
+      "region": "orlando",
+      "kind": "market",
+      "url": "https://celebration.fl.us/events/farmers-market-13/var/ri-43.l-L1",
+      "place": "Celebration Town Center",
+      "blurb": "A small year-round Sunday market in Celebration's town center."
+    },
+    {
+      "name": "Cheers to New Year's 5K Run/Walk",
+      "date": "2027-01-02",
+      "time": "10:00",
+      "venue": "Shingle Creek Bike Trailhead",
+      "address": "4155 W Vine St, Kissimmee, FL 34741",
+      "region": "orlando",
+      "kind": "outdoors",
+      "url": "https://runsignup.com/Race/FL/Kissimmee/CheersToNewYearS5kRunWalkOrlando",
+      "blurb": "A New Year's 5K run and walk on the Shingle Creek trail in Kissimmee. Walkers are welcome."
+    },
+    {
+      "name": "El Chacal",
+      "date": "2027-01-02",
+      "venue": "House of Blues Orlando",
+      "address": "1490 E Buena Vista Dr, Lake Buena Vista, FL 32830",
+      "region": "orlando",
+      "kind": "music",
+      "url": "https://www.livenation.com/venue/KovZpaFIme/house-of-blues-orlando-events",
+      "place": "Disney Springs",
+      "blurb": "Cuban singer El Chacal plays House of Blues at Disney Springs. Check times, as listings show 7 p.m. doors and an 8:30 p.m. show."
+    },
+    {
+      "name": "Mersiv: Nostalgia Tour",
+      "date": "2027-01-02",
+      "time": "22:00",
+      "venue": "The Vanguard",
+      "address": "578 N Orange Ave, Orlando, FL 32801",
+      "region": "orlando",
+      "kind": "music",
+      "url": "https://happeningnext.com/event/mersiv-at-the-vanguard-eid1ef0l9kgt7ia",
+      "blurb": "Mersiv brings his Nostalgia Tour to the downtown Orlando club for a late Saturday show."
+    },
+    {
+      "name": "Isamu Noguchi: Metal the Mirror",
+      "dates": [
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "venue": "Mennello Museum of American Art",
+      "address": "900 E Princeton St, Orlando, FL 32803",
+      "region": "orlando",
+      "kind": "arts",
+      "price": "$8",
+      "url": "https://www.mennellomuseum.org/Collections-Exhibitions/Exhibitions/ISAMU-NOGUCHI-METAL-THE-MIRROR-August-28-2026-February-28-2027",
+      "place": "Mennello Museum of American Art",
+      "blurb": "Nine galvanized steel sculptures by Isamu Noguchi from the early 1980s, on view through February. The museum is open 10:30 a.m. to 4:30 p.m. Saturday and noon to 4:30 p.m. Sunday."
+    },
+    {
+      "name": "Christmas Bricktacular at LEGOLAND Florida",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "venue": "LEGOLAND Florida Resort",
+      "place": "LEGOLAND Florida",
+      "region": "orlando",
+      "kind": "family",
+      "url": "https://www.legoland.com/florida/blog/legoland-christmas-bricktacular-guide/",
+      "blurb": "The park's holiday event wraps up this weekend, with Jan. 1-3 the final dates of the season. Holiday shows and seasonal treats run during the day; check times on the park calendar."
+    },
+    {
+      "name": "Holiday & History Home Tour at El Retiro",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "time": "10:00",
+      "end": "16:00",
+      "venue": "El Retiro at Bok Tower Gardens",
+      "place": "Bok Tower Gardens",
+      "region": "orlando",
+      "kind": "arts",
+      "url": "https://boktowergardens.org/event/holiday-home-history-tour/",
+      "blurb": "Tour the first floor of the 20-room El Retiro mansion, still decorated for the holidays. The house tour is an added ticket on top of Gardens admission, and volunteer pianists play in the house on Saturday from 11 a.m. to 3 p.m."
+    },
+    {
+      "name": "Stories in Stone: Primal (final days)",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "time": "08:00",
+      "end": "17:00",
+      "venue": "Bok Tower Gardens",
+      "place": "Bok Tower Gardens",
+      "region": "orlando",
+      "kind": "arts",
+      "price": "With Gardens admission",
+      "url": "https://boktowergardens.org/event/stories-in-stone-primal-garden-exhibit/",
+      "blurb": "Last chance to see this outdoor exhibit of huge balanced stone sculptures and short videos about gravity and patience. It closes Sunday, Jan. 3."
+    },
+    {
+      "name": "Peace into the New Year with Paisley Craze",
+      "date": "2027-01-02",
+      "time": "19:00",
+      "end": "21:00",
+      "venue": "Oval Lawn, Bok Tower Gardens",
+      "place": "Bok Tower Gardens",
+      "region": "orlando",
+      "kind": "music",
+      "price": "$25",
+      "url": "https://boktowergardens.org/event/holiday-concert-5-peace-into-the-new-year-with-paisley-craze/",
+      "blurb": "A five-piece band plays 1960s hits, from the British Invasion to Motown, on the lawn to welcome the new year. Adults $25 and kids 6-17 $12 (includes Gardens admission); bring chairs or blankets.",
+      "pick": true
+    },
+    {
+      "name": "Starlight Nights in Downtown Winter Haven",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "time": "17:30",
+      "end": "22:00",
+      "venue": "Downtown Winter Haven",
+      "address": "35 4th St NW, Winter Haven, FL 33881",
+      "region": "orlando",
+      "kind": "festival",
+      "price": "Free",
+      "url": "https://visitcentralflorida.org/events/starlight-nights-downtown/",
+      "blurb": "More than 22,000 lights still glow across the historic downtown and Central Park through Jan. 7. Stroll, shop and look for the selfie stations."
+    },
+    {
+      "name": "Downtown Farmers Curb Market",
+      "date": "2027-01-02",
+      "time": "08:00",
+      "end": "14:00",
+      "venue": "Downtown Lakeland (N. Kentucky Ave.)",
+      "address": "200 N Kentucky Ave, Lakeland, FL 33801",
+      "region": "orlando",
+      "kind": "market",
+      "url": "https://visitcentralflorida.org/events/lakeland-downtown-farmers-curb-market",
+      "blurb": "Lakeland's weekly Saturday market fills the 200 block of North Kentucky Avenue and East Bay Street with produce, baked goods and crafts."
+    },
+    {
+      "name": "Winter Haven Farmers Market",
+      "date": "2027-01-02",
+      "time": "09:00",
+      "end": "13:00",
+      "venue": "Downtown Winter Haven (Magnolia Ave.)",
+      "address": "Magnolia Ave between 2nd St SW and 3rd St SW, Winter Haven, FL 33880",
+      "region": "orlando",
+      "kind": "market",
+      "url": "https://visitcentralflorida.org/events/winter-haven-farmers-market/",
+      "blurb": "The Saturday market sets up along Magnolia Avenue downtown, rain or shine. Vendor lists are posted each Friday on the market's Facebook page."
+    },
+    {
+      "name": "Birding on the Boardwalk",
+      "date": "2027-01-02",
+      "time": "10:00",
+      "end": "12:00",
+      "venue": "Bonnet Springs Park (Blanton Family Lagoon Observation Dock)",
+      "address": "400 Bonnet Springs Blvd, Lakeland, FL 33815",
+      "region": "orlando",
+      "kind": "outdoors",
+      "price": "Free",
+      "url": "https://bonnetspringspark.com/event/birding-on-the-boardwalk-jan-02-2027/",
+      "blurb": "Volunteers and the Lake Region Audubon Society help you spot winter and migratory birds with binoculars and scopes. Good for beginners; kids need an adult."
+    },
+    {
+      "name": "Cars & Coffee at Bonnet Springs Park",
+      "date": "2027-01-02",
+      "time": "07:00",
+      "end": "10:00",
+      "venue": "Bonnet Springs Park (lot across from the Welcome Center)",
+      "address": "400 Bonnet Springs Blvd, Lakeland, FL 33815",
+      "region": "orlando",
+      "kind": "other",
+      "url": "https://bonnetspringspark.com/event/cars-coffee-jan-02-2027/",
+      "blurb": "The monthly first-Saturday car meetup brings classics, exotics, hot rods and imports to the park. Coffee and breakfast are sold separately."
+    },
+    {
+      "name": "Southeastern Fire Basketball vs. St. Thomas (doubleheader)",
+      "date": "2027-01-02",
+      "time": "14:00",
+      "venue": "The Furnace, Southeastern University",
+      "address": "1000 Longfellow Blvd, Lakeland, FL 33801",
+      "region": "orlando",
+      "kind": "sports",
+      "url": "https://fire.seu.edu/sports/womens-basketball/schedule",
+      "blurb": "Southeastern hosts St. Thomas in Sun Conference play: the women tip off at 2 p.m. and the men, against No. 12 St. Thomas, at 4 p.m."
+    },
+    {
+      "name": "First Day Hike: Cypress Swamp & Trek to the Historic Dam",
+      "date": "2027-01-01",
+      "time": "09:00",
+      "end": "11:30",
+      "venue": "Highlands Hammock State Park",
+      "place": "Highlands Hammock State Park",
+      "region": "orlando",
+      "kind": "outdoors",
+      "price": "Free with park entry",
+      "url": "https://www.floridastateparks.org/events/first-day-hikes-cypress-swamp-trek-historic-dam",
+      "blurb": "Rangers lead an easy, accessible half-mile walk on the Cypress Swamp Trail, then an optional 1.5-mile trek to the historic dam. Park entry is $6 per vehicle; no pets."
+    },
+    {
+      "name": "Lake Placid Farmers Market",
+      "date": "2027-01-02",
+      "time": "08:00",
+      "end": "13:30",
+      "venue": "The Journal Plaza",
+      "address": "231 N Main Ave, Lake Placid, FL 33852",
+      "region": "orlando",
+      "kind": "market",
+      "url": "https://visitsebring.com/event/lake-placid-farmers-market-2/",
+      "blurb": "Local farmers, ranchers, bakers and artisans set up in a park-like plaza with live music. Pair it with a walk past the town's famous murals."
+    },
     {
       "name": "Nights of Lights",
       "dates": [
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27"
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
       ],
-      "venue": "Historic downtown St. Augustine",
+      "venue": "Historic Downtown St. Augustine",
+      "place": "St. George Street",
       "region": "northeast",
       "kind": "festival",
-      "price": "Free",
       "url": "https://www.visitstaugustine.com/event/nights-lights",
-      "place": "St. George Street",
       "pick": true,
-      "blurb": "Millions of white lights across the historic district every night through Jan 18, 2027."
+      "blurb": "Holiday lights glow across historic downtown St. Augustine from dusk to dawn, and the display runs through Jan. 18. Free park-and-ride shuttles run 1 to 11 p.m. on Jan. 1 and 2."
     },
     {
-      "name": "Magical Ride with Capt. Mayhem",
+      "name": "Old Town Trolley's Famous Nights of Lights Tour",
       "dates": [
-        "2026-12-26",
-        "2026-12-27"
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
       ],
-      "time": "18:15",
-      "end": "21:15",
-      "venue": "47 Cordova Street",
-      "address": "47 Cordova St, St. Augustine, FL",
+      "venue": "Old Town Trolley Tours of St. Augustine",
+      "place": "Old Town Trolley Tours of St. Augustine",
       "region": "northeast",
       "kind": "family",
-      "url": "https://www.visitstaugustine.com/event/tasting-tours-capt-mayhem",
-      "blurb": "Guided holiday-lights ride that departs from Cordova Street and runs nightly Dec 26 to Jan 17."
+      "url": "https://www.visitstaugustine.com/events/nights-lights",
+      "blurb": "A narrated trolley ride past the Nights of Lights displays, running evenings through Jan. 18. Check times and holiday schedules before you go."
     },
     {
-      "name": "Tampa Bay's Festival of Lights & Santa's Village",
+      "name": "Explore Tours Nights of Lights Tour",
       "dates": [
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27"
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
       ],
       "time": "18:00",
-      "end": "22:00",
-      "venue": "Hillsborough County Fairgrounds",
-      "region": "tampabay",
+      "venue": "Lot behind the Lightner Museum",
+      "address": "143 Cordova Street, St. Augustine, FL 32084",
+      "region": "northeast",
       "kind": "family",
-      "price": "$30 per car (rides extra)",
-      "url": "https://www.visittampabay.com/tampa-events/details/santas-carnival-at-tampa-bays-festival-of-lights/103309/",
-      "pick": true,
-      "blurb": "A 2-mile drive-thru light show plus Santa's Village with a Santa train, Ferris wheel and family coaster. Open Christmas Day; last night is Dec 27."
+      "price": "$120 per row (up to 3 people)",
+      "url": "https://www.visitstaugustine.com/event/explore-tours-nights-lights-tour",
+      "blurb": "A guided ride through the Nights of Lights, leaving on the hour at 6, 7 and 8 p.m. Private tours are $250, and parking is not included."
     },
     {
-      "name": "Dazzling Nights",
-      "dates": [
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "time": "17:30",
-      "end": "21:15",
-      "venue": "Harry P. Leu Gardens",
-      "region": "orlando",
-      "kind": "outdoors",
-      "price": "From $35 adults",
-      "url": "https://www.leugardens.org/Events/Calendar-of-Events/Holidays-at-Leu-Gardens",
-      "place": "Harry P. Leu Gardens",
+      "name": "Old City Farmers Market",
+      "date": "2027-01-02",
+      "time": "08:30",
+      "end": "12:30",
+      "venue": "St. Augustine Amphitheatre",
+      "address": "1340 A1A South, St. Augustine, FL 32080",
+      "region": "northeast",
+      "kind": "market",
+      "price": "Free",
+      "url": "https://www.visitstaugustine.com/event/old-city-farmers-market",
+      "blurb": "The weekly Saturday farmers market at the St. Augustine Amphitheatre, with local produce, baked goods and food stands."
+    },
+    {
+      "name": "Jacksonville Jaguars vs. Washington Commanders",
+      "date": "2027-01-02",
+      "time": "16:30",
+      "venue": "EverBank Stadium",
+      "address": "1 EverBank Stadium Drive, Jacksonville, FL 32202",
+      "region": "northeast",
+      "kind": "sports",
+      "url": "https://www.jaguars.com/news/commanders-vs-jaguars-week-17-date-time-announced",
       "pick": true,
-      "blurb": "Timed-entry holiday light walk with a 50-foot snowman and new Polar Nights zone, nightly through Jan 3."
+      "blurb": "The Jaguars host Washington in their Week 17 home game, on NBC. It is the team's last regular-season home game."
+    },
+    {
+      "name": "Riverside Arts Market",
+      "date": "2027-01-02",
+      "time": "10:00",
+      "end": "15:00",
+      "venue": "Riverside Arts Market",
+      "place": "Riverside Arts Market",
+      "region": "northeast",
+      "kind": "market",
+      "url": "https://marketspread.com/market/9833/riverside-arts-market",
+      "blurb": "The weekly Saturday arts and food market under the Fuller Warren Bridge, with Jan. 2 as its first market of 2027."
     },
     {
       "name": "Johnsonville Night Lights in the Garden",
       "dates": [
-        "2026-12-26",
-        "2026-12-27"
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
       ],
       "time": "18:00",
+      "end": "22:00",
       "venue": "Naples Botanical Garden",
-      "region": "southwest",
-      "kind": "outdoors",
-      "price": "From $36 adults (non-member)",
-      "url": "https://www.naplesgarden.org/events/johnsonville-night-lights-in-the-garden/2026-11-27/",
       "place": "Naples Botanical Garden",
-      "blurb": "Holiday lights through the tropical garden. Closed Dec 24 and 25; open Dec 26 and 27."
+      "region": "southwest",
+      "kind": "family",
+      "price": "$42 adults, $20 children (non-members)",
+      "url": "https://www.naplesgarden.org/series/johnsonville-night-lights-in-the-garden/",
+      "pick": true,
+      "blurb": "The garden is lit up for evening walks, and Jan. 3 is the final night. Late-night entry from 7:45 p.m. costs less."
     },
     {
-      "name": "Historic Holiday Nights",
+      "name": "Edison & Ford Holiday Nights",
       "dates": [
-        "2026-12-26",
-        "2026-12-27"
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
       ],
       "time": "17:30",
       "end": "21:00",
       "venue": "Edison & Ford Winter Estates",
+      "place": "Edison & Ford Winter Estates",
       "region": "southwest",
       "kind": "family",
+      "price": "$23 adults",
       "url": "https://www.edisonfordwinterestates.org/events/annual-historic-holiday-nights-celebration/",
-      "place": "Edison & Ford Winter Estates",
-      "blurb": "Evening holiday lights at the Edison and Ford estates through Jan 3. Closed Christmas Eve and Christmas Day."
+      "blurb": "The historic winter homes of Thomas Edison and Henry Ford are decorated and lit for the season, and Jan. 3 is the last night. Last admission is 8:30 p.m., and teens are $13."
     },
     {
-      "name": "Winter Village",
-      "dates": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "venue": "Curtis Hixon Waterfront Park",
-      "region": "tampabay",
-      "kind": "family",
-      "price": "Free entry (skating extra)",
-      "url": "https://www.tampabay28.com/in-your-community/winter-village-returns-to-downtown-tampa-with-free-admission-ice-skating-and-local-holiday-shopping",
-      "place": "Curtis Hixon Waterfront Park",
-      "blurb": "Outdoor ice skating, local vendors and the River of Lights cruise, open through Jan 3. Check the park for exact hours."
-    },
-    {
-      "name": "Enchant Christmas",
-      "dates": [
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "venue": "Tropicana Field",
-      "region": "tampabay",
-      "kind": "family",
-      "price": "Tickets from about $23",
-      "url": "https://www.visitstpeteclearwater.com/event/enchant-christmas/63083",
-      "blurb": "Indoor light maze and Christmas village with ice skating. The last day is Dec 27."
-    },
-    {
-      "name": "Light Up BSP",
-      "dates": [
-        "2026-12-25",
-        "2026-12-26",
-        "2026-12-27"
-      ],
-      "venue": "Bonnet Springs Park",
-      "region": "orlando",
-      "kind": "family",
-      "price": "Free",
-      "url": "https://www.legoland.com/florida/blog/things-to-do-on-new-years-eve-lakeland-fl/",
-      "blurb": "Free holiday lights and music at Bonnet Springs Park in Lakeland through Dec 31. Check the park for nightly hours."
-    },
-    {
-      "name": "Orlando Magic vs. Toronto Raptors",
-      "date": "2026-12-26",
-      "time": "19:00",
-      "venue": "Kia Center",
-      "region": "orlando",
-      "kind": "sports",
-      "blurb": "NBA home game in downtown Orlando."
-    },
-    {
-      "name": "Florida Panthers vs. Tampa Bay Lightning",
-      "date": "2026-12-26",
+      "name": "Florida Panthers vs. Montreal Canadiens",
+      "date": "2027-01-02",
+      "time": "16:00",
       "venue": "Amerant Bank Arena",
+      "address": "1 Panther Parkway, Sunrise, FL 33323",
       "region": "southeast",
       "kind": "sports",
       "url": "https://www.nhl.com/panthers/news/florida-panthers-announce-2026-27-regular-season-schedule",
-      "pick": true,
-      "blurb": "Florida rivalry game in Sunrise. Check the Panthers site for the puck drop time."
+      "blurb": "The Panthers host Montreal in a Saturday afternoon home game."
     },
     {
-      "name": "Miami Heat vs. Charlotte Hornets",
-      "date": "2026-12-27",
-      "time": "18:00",
-      "venue": "Kaseya Center",
-      "region": "southeast",
-      "kind": "sports",
-      "blurb": "NBA home game in downtown Miami."
-    },
-    {
-      "name": "Miami Dolphins vs. Los Angeles Chargers",
-      "date": "2026-12-27",
+      "name": "Miami Dolphins vs. Buffalo Bills",
+      "date": "2027-01-03",
       "time": "13:00",
       "venue": "Hard Rock Stadium",
+      "address": "347 Don Shula Drive, Miami Gardens, FL 33056",
       "region": "southeast",
       "kind": "sports",
-      "url": "https://www.miamiandbeaches.com/event/miami-dolphins-vs-los-angeles-chargers/18725",
+      "url": "https://www.nfl.com/schedules/2026/by-team/miami-dolphins",
       "pick": true,
-      "blurb": "Week 16 NFL game in Miami Gardens, on FOX."
+      "blurb": "The Dolphins host Buffalo in their Week 17 home game. Week 17 games can be moved under the NFL's flex rules, so check the time closer to the day."
+    },
+    {
+      "name": "Zoo Lights",
+      "dates": [
+        "2027-01-01",
+        "2027-01-02",
+        "2027-01-03"
+      ],
+      "time": "17:00",
+      "end": "21:00",
+      "venue": "Palm Beach Zoo",
+      "place": "Palm Beach Zoo",
+      "region": "southeast",
+      "kind": "family",
+      "url": "https://www.palmbeachzoo.org/zoo-lights",
+      "blurb": "The zoo's holiday light walk runs evenings through Jan. 3, with some premium nights open until 10 p.m."
     }
   ]
 }
